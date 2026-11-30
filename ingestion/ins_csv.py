@@ -67,7 +67,8 @@ def read_ins_csv(file_path: str | Path) -> pl.DataFrame:
     # Assign the actual column names.
     data.columns = headers
 
-    # Give the first column a meaningful name.
-    data = data.rename({"column_0": "category"})
+    # Give the first column a meaningful name when the source header was blank.
+    if "column_0" in data.columns:
+        data = data.rename({"column_0": "category"})
     
     return data

@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Optional: pytest is not required. The suite uses stdlib unittest
+# (python -m unittest discover -s tests -t . -v) but pytest can also collect it.
+pytest

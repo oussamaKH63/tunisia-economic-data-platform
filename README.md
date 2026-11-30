@@ -112,6 +112,17 @@ dbt docs serve    --project-dir dbt --profiles-dir dbt --port 8080
 docker compose up -d metabase
 ```
 
+## Tests
+
+The test suite uses the standard-library `unittest` runner (no extra deps):
+
+```powershell
+python -m unittest discover -s tests -t . -v
+```
+
+`pytest` also collects these tests if you prefer it
+(`pip install -r requirements-dev.txt`, then `pytest`).
+
 ## Data model
 
 **Staging (views, `analytics_staging`):**

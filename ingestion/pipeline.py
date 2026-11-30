@@ -216,14 +216,14 @@ def run(sectors: list[str] | None = None, dry_run: bool = False) -> bool:
     ok = sum(1 for _, _, s in results if s in ("ok", "dry-run"))
     err = [(name, msg) for name, _, msg in results if msg.startswith("ERROR")]
 
-    print(f"\n{'DRY RUN — ' if dry_run else ''}Pipeline finished in {elapsed:.1f}s")
+    print(f"\n{'DRY RUN - ' if dry_run else ''}Pipeline finished in {elapsed:.1f}s")
     print(f"  {ok}/{len(results)} datasets written")
     for name, msg in err:
         print(f"  [FAIL] {name}: {msg}")
 
     if not dry_run:
         for name, rows, status in results:
-            icon = "✓" if status == "ok" else "✗" if status.startswith("ERROR") else "~"
+            icon = "[OK]" if status == "ok" else "[FAIL]" if status.startswith("ERROR") else "~~~"
             print(f"  {icon} {name:60s}  {rows:>6} rows")
 
     return len(err) == 0

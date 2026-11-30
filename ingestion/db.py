@@ -155,10 +155,10 @@ def load(sectors: list[str] | None = None, drop: bool = False) -> bool:
             try:
                 df = pl.read_parquet(path)
                 _create_table(conn, name, df)
-                print(f"  ✓ raw.{name:50s} {df.height:>6} rows")
+                print(f"  [OK] raw.{name:50s} {df.height:>6} rows")
                 ok += 1
             except Exception as exc:
-                print(f"  ✗ {name}: {exc}")
+                print(f"  [FAIL] {name}: {exc}")
                 conn.rollback()
                 failed += 1
 
