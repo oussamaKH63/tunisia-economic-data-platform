@@ -1,0 +1,13 @@
+# Copy to profiles.yml (which is gitignored) and adjust if needed.
+tunisia_economy:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('POSTGRES_HOST', 'localhost') }}"
+      port: 5434
+      user: "{{ env_var('POSTGRES_USER', 'tunisia') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD', 'tunisia_dev') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'tunisia_economy') }}"
+      schema: analytics
+      threads: 4

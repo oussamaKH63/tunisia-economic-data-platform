@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: gdp_value_added
+      - name: gdp_decomposition
+      - name: uem
+      - name: emp
+      - name: inflation_glissement_annuel
+      - name: balance_commerciale_annuelle_millions_de_dinars
+      - name: bop6
+      - name: met
+      - name: export_selon_groupement_sectoriel_d_activite
+      - name: import_selon_groupement_sectoriel_d_activite

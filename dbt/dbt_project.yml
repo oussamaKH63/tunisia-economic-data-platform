@@ -1,0 +1,17 @@
+name: tunisia_economy
+version: "1.0.0"
+config-version: 2
+
+profile: tunisia_economy
+
+model-paths: ["models"]
+target-path: "target"
+
+models:
+  tunisia_economy:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
