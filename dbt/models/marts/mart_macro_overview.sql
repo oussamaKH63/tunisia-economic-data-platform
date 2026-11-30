@@ -6,8 +6,8 @@ with gdp as (
         sum(value_mdt) as gdp_mdt
     from {{ ref('stg_gdp_value_added') }}
     where not is_quarter
-      and industry ilike 'Produit Int%'
-    group by cast(split_part(period, '-', 1) as int)
+      and trim(industry) = 'Produit Intérieur Brut'
+    group by 1
 ),
 
 unemployment as (
@@ -27,18 +27,29 @@ trade as (
         imports_mdt,
         trade_balance_mdt
     from {{ ref('stg_trade_balance') }}
+),
+
+years as (
+    select year from gdp
+    union
+    select year from unemployment
+    union
+    select year from employment
+    union
+    select year from trade
 )
 
 select
-    coalesce(g.year, u.year, t.year) as year,
+    y.year,
     g.gdp_mdt,
     u.unemployment_rate_pct,
     e.employed_persons,
     t.exports_mdt,
     t.imports_mdt,
     t.trade_balance_mdt
-from gdp g
-full outer join unemployment u on u.year = g.year
-full outer join employment   e on e.year = coalesce(g.year, u.year)
-full outer join trade        t on t.year = coalesce(g.year, u.year)
-order by year
+from years y
+left join gdp          g on g.year = y.year
+left join unemployment u on u.year = y.year
+left join employment   e on e.year = y.year
+left join trade        t on t.year = y.year
+order by y.year

@@ -83,6 +83,17 @@ def read_gdp_value_added(file_path: str | Path) -> pl.DataFrame:
             headers.append(name)
 
     data = raw.slice(3)
+
+    # The sheet stacks three blocks under the same industry names: the
+    # value-added levels (what we want), then annual growth, then quarterly
+    # growth, each introduced by a 'Variation en glissement ...' sub-header
+    # row. Keep only the levels block so growth rates don't overwrite them.
+    for index, row in enumerate(data.iter_rows()):
+        first = row[0]
+        if first is not None and str(first).strip().startswith("Variation en glissement"):
+            data = data.slice(0, index)
+            break
+
     data.columns = headers
 
     data = data.filter(

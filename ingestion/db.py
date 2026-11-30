@@ -103,7 +103,7 @@ def _create_table(conn, name: str, df: pl.DataFrame) -> list[str]:
     )
     with conn.cursor() as cur:
         cur.execute(
-            sql.SQL("DROP TABLE IF EXISTS raw.{}").format(sql.Identifier(name))
+            sql.SQL("DROP TABLE IF EXISTS raw.{} CASCADE").format(sql.Identifier(name))
         )
         cur.execute(
             sql.SQL("CREATE TABLE raw.{} ({})").format(

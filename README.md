@@ -1,2 +1,142 @@
-# tunisia-economic-data-platform
-An end-to-end data engineering project analyzing Tunisia's economic indicators and international trade using Python, PostgreSQL, dbt, Airflow and Metabase.
+# Tunisia Economic Data Platform
+
+An end-to-end data engineering project that ingests Tunisia's official economic
+indicators (INS) and international trade/finance series (IMF SDMX), models them
+with dbt, and exposes them for analysis in Metabase.
+
+## Architecture
+
+```
+data/raw/ins/**            (CSV, XLSX)
+data/raw/ins/**            (IMF SDMX XML)
+        │
+        ▼
+ingestion/  (Polars readers → normalised, long-format data)
+        │
+        ▼
+data/curated/**/*.parquet  (one file per dataset, not committed)
+        │
+        ▼
+ingestion/db.py            (loads parquet into Postgres `raw` schema)
+        │
+        ▼
+dbt staging (views) → dbt marts (tables)
+        │
+        ▼
+Metabase dashboards
+```
+
+## Tech stack
+
+- **Ingestion:** Python 3.12, Polars
+- **Warehouse:** PostgreSQL 16 (Docker)
+- **Transformation:** dbt (`dbt-postgres`)
+- **BI:** Metabase (Docker)
+
+## Project layout
+
+```
+ingestion/
+  ins_csv.py      INS CSV reader (skips metadata, finds the header)
+  ins_xlsx.py     GDP quarterly Excel workbooks (value added + decomposition)
+  imf_sdmx.py     IMF SDMX 2.1 XML reader (BOP6, EMP, UEM, ...)
+  registry.py     file → reader mapping
+  pipeline.py     raw → data/curated/*.parquet
+  db.py           data/curated/*.parquet → Postgres `raw` schema
+dbt/
+  models/staging/ staging views (one per source)
+  models/marts/   analytics tables
+docker-compose.yml  Postgres + Metabase
+requirements.txt
+```
+
+## Prerequisites
+
+- Python 3.12
+- Docker Desktop (for Postgres + Metabase)
+
+## Setup
+
+```powershell
+# 1. Python environment
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# 2. Start Postgres (and optionally Metabase)
+docker compose up -d postgres
+# docker compose up -d metabase
+
+# 3. Configure credentials
+copy .env.example .env
+copy dbt\profiles.example.yml dbt\profiles.yml
+```
+
+`.env` keys (all optional; defaults match `docker-compose.yml`):
+
+```
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5434
+POSTGRES_DB=tunisia_economy
+POSTGRES_USER=tunisia
+POSTGRES_PASSWORD=tunisia_dev
+```
+
+## Running the pipeline
+
+Run in this order:
+
+```powershell
+# 1. Raw files → curated parquet
+python -m ingestion.pipeline                 # everything
+python -m ingestion.pipeline --sector gdp    # one sector
+python -m ingestion.pipeline --dry-run       # preview
+
+# 2. Curated parquet → Postgres `raw` schema
+python -m ingestion.db
+python -m ingestion.db --sector gdp --drop   # drop & recreate `raw`
+
+# 3. Transform with dbt
+dbt run   --project-dir dbt --profiles-dir dbt
+dbt test  --project-dir dbt --profiles-dir dbt
+```
+
+### Viewing the data
+
+```powershell
+# dbt docs + lineage graph  → http://localhost:8080
+dbt docs generate --project-dir dbt --profiles-dir dbt
+dbt docs serve    --project-dir dbt --profiles-dir dbt --port 8080
+
+# Metabase  → http://localhost:3300
+docker compose up -d metabase
+```
+
+## Data model
+
+**Staging (views, `analytics_staging`):**
+
+| Model | Source | Grain |
+| --- | --- | --- |
+| `stg_gdp_value_added` | INS GDP workbooks | industry × period (quarter/year) |
+| `stg_employment` | IMF EMP | year |
+| `stg_unemployment` | IMF UEM | year |
+| `stg_inflation` | INS CPI (glissement annuel) | month, all-items |
+| `stg_trade_balance` | INS trade balance | year |
+
+**Marts (tables, `analytics_marts`):**
+
+| Model | Description |
+| --- | --- |
+| `mart_macro_overview` | Annual GDP, unemployment, employment, exports/imports, trade balance |
+
+## Notes & limitations
+
+- The `data/` directory is **not committed**; regenerate it with the ingestion
+  pipeline.
+- `dbt/profiles.yml` and `.env` contain credentials and are gitignored.
+- GDP source workbooks currently cover 2020 onward, so `gdp_mdt` in the mart is
+  null before 2020 even though employment/trade series reach further back.
+- The GDP Excel sheet stacks value-added levels, annual growth, and quarterly
+  growth blocks under identical industry names; the reader keeps only the
+  levels block.
