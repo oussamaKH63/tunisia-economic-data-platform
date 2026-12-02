@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: mart_sector_indicators
+    description: >
+      Tidy long series for all INS sectors, one (deduplicated) row per
+      sector, dataset, category and period, with a real date and typed value.
+    columns:
+      - name: sector
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - agriculture
+                - education
+                - health
+                - infrastructure
+                - labor
+                - pci
+                - social
+                - tourism
+                - trade
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: category
+        data_tests:
+          - not_null
+      - name: period_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - annual
+                - quarterly
+                - monthly
+      - name: period_date
+        data_tests:
+          - not_null
+      - name: value
+        data_tests:
+          - not_null
+
+  - name: mart_macro_overview
+    description: Annual GDP, unemployment, employment and trade balance.
+    columns:
+      - name: year
+        data_tests:
+          - not_null
+          - unique

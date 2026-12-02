@@ -2,7 +2,7 @@
 -- (sector, dataset, category, period) with a real date and typed value.
 {{ config(materialized='table') }}
 
-select
+select distinct
     sector,
     dataset,
     category,

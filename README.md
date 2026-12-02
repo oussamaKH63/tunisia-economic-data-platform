@@ -158,3 +158,7 @@ annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
 - The GDP Excel sheet stacks value-added levels, annual growth, and quarterly
   growth blocks under identical industry names; the reader keeps only the
   levels block.
+- `distribution_of_livestock_by_region` packs species and region rows into the
+  single `category` column, so region labels repeat across species;
+  `mart_sector_indicators` deduplicates the identical rows, but that
+  species/region context is not preserved.
