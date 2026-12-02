@@ -134,12 +134,19 @@ python -m unittest discover -s tests -t . -v
 | `stg_unemployment` | IMF UEM | year |
 | `stg_inflation` | INS CPI (glissement annuel) | month, all-items |
 | `stg_trade_balance` | INS trade balance | year |
+| `stg_ins_wide_long` | All wide INS tables (9 sectors, 49 datasets) | sector × dataset × category × period |
+
+`stg_ins_wide_long` unpivots every wide INS table (a `category` column plus one
+column per period) into long format and parses the mixed period labels:
+annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
+(`juin 2026`, `June 2025`, `février 2026`).
 
 **Marts (tables, `analytics_marts`):**
 
 | Model | Description |
 | --- | --- |
 | `mart_macro_overview` | Annual GDP, unemployment, employment, exports/imports, trade balance |
+| `mart_sector_indicators` | Tidy long series for all sectors, with `year`/`quarter`/`month` and typed `value` |
 
 ## Notes & limitations
 

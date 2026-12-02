@@ -4,13 +4,73 @@ sources:
   - name: raw
     schema: raw
     tables:
+      # GDP
       - name: gdp_value_added
       - name: gdp_decomposition
-      - name: uem
+      # Labor (IMF SDMX)
       - name: emp
-      - name: inflation_glissement_annuel
-      - name: balance_commerciale_annuelle_millions_de_dinars
+      - name: uem
+      # Trade (IMF SDMX)
       - name: bop6
+      - name: cgd
+      - name: exd
+      - name: iip6
       - name: met
+      # Agriculture
+      - name: agricultural_product_harvested
+      - name: aquaculture
+      - name: distribution_of_agricultural_land_by_type_of_use
+      - name: distribution_of_livestock_by_region
+      - name: evolution_of_the_area_sown_to_cereals
+      - name: harvested_area
+      - name: livestock_number
+      - name: marine_fisheries_live_weight_in_tons
+      - name: poultry_farming
+      - name: production_and_utilization_of_milk_on_the_farm
+      - name: structural_data_for_agriculture
+      - name: total_production_of_meat_by_type
+      # Education
+      - name: graduate_students
+      - name: regular_registered_students
+      - name: teaching_staff
+      # Health
+      - name: pharmacies
+      - name: private_health_infrastructure
+      - name: public_health_infrastructure
+      # Infrastructure
+      - name: general_indicators_of_infrastructure
+      # Labor (wide INS)
+      - name: annual_evolution_of_the_minimum_wage_48_hours_plan
+      - name: employed_by_industry
+      - name: evolution_of_active_population_by_sex
+      - name: evolution_of_job_placements_completed
+      - name: job_creation_evolution_by_sex
+      - name: monthly_evolution_of_the_minimum_wage_48_hours_plan
+      - name: received_job_requests
+      # Prices (PCI)
+      - name: evolution_de_l_indice_des_prix_a_la_consommation_familiale_selo
+      - name: indice_annuel_des_prix_a_la_consommation_familiale_ipc_2015_100
+      - name: indice_mensuel_des_prix_a_la_consommation_familiale_ipc_2015_10
+      - name: inflation_glissement_annuel
+      - name: variations_des_indices_des_prix_a_la_consommation_ipc_2015_100
+      # Social
+      - name: extreme_poverty_rate_by_place_of_residence
+      - name: general_data
+      - name: general_data_1
+      - name: housing_structures_by_type
+      - name: poverty_rate_by_place_of_residence
+      # Tourism
+      - name: average_length_of_stay_days
+      - name: bed_capacity
+      - name: direct_tourism_jobs
+      - name: number_of_touristic_establishments
+      - name: touristic_foreign_exchange_earnings
+      # Trade (wide INS)
+      - name: balance_commerciale_annuelle_millions_de_dinars
+      - name: balance_commerciale_mensuelle_millions_de_dinars
+      - name: balance_commerciale_par_type_d_utilisation_a_l_export
+      - name: balance_commerciale_par_type_d_utilisation_a_l_import
       - name: export_selon_groupement_sectoriel_d_activite
+      - name: export_selon_groupement_sectoriel_d_activite_cvs_cec
       - name: import_selon_groupement_sectoriel_d_activite
+      - name: import_selon_groupement_sectoriel_d_activite_cvs_cec
