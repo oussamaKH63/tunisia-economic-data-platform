@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: stg_imf_long
+    description: Long-format union of the five IMF SDMX datasets.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: time_period
+        data_tests:
+          - not_null
+
+  - name: stg_gdp_decomposition
+    description: Quarterly GDP expenditure components (INS).
+    columns:
+      - name: quarter
+        data_tests:
+          - not_null
+      - name: component
+        data_tests:
+          - not_null
+      - name: value_mdt
+        data_tests:
+          - not_null

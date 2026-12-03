@@ -48,3 +48,37 @@ models:
         data_tests:
           - not_null
           - unique
+
+  - name: mart_imf_series
+    description: Tidy IMF SDMX series (BOP6, CGD, EXD, IIP6, MET) with dates.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: period_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - annual
+                - quarterly
+                - monthly
+      - name: period_date
+        data_tests:
+          - not_null
+
+  - name: mart_gdp_decomposition
+    description: Quarterly GDP expenditure components (INS).
+    columns:
+      - name: quarter
+        data_tests:
+          - not_null
+      - name: component
+        data_tests:
+          - not_null
+      - name: value_mdt
+        data_tests:
+          - not_null

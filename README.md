@@ -135,6 +135,8 @@ python -m unittest discover -s tests -t . -v
 | `stg_inflation` | INS CPI (glissement annuel) | month, all-items |
 | `stg_trade_balance` | INS trade balance | year |
 | `stg_ins_wide_long` | All wide INS tables (9 sectors, 49 datasets) | sector × dataset × category × period |
+| `stg_gdp_decomposition` | INS GDP decomposition | component × quarter |
+| `stg_imf_long` | IMF SDMX (BOP6, CGD, EXD, IIP6, MET) | dataset × indicator × unit × period |
 
 `stg_ins_wide_long` unpivots every wide INS table (a `category` column plus one
 column per period) into long format and parses the mixed period labels:
@@ -147,6 +149,8 @@ annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
 | --- | --- |
 | `mart_macro_overview` | Annual GDP, unemployment, employment, exports/imports, trade balance |
 | `mart_sector_indicators` | Tidy long series for all sectors, with `year`/`quarter`/`month` and typed `value` |
+| `mart_imf_series` | Tidy IMF series (BOP6, CGD, EXD, IIP6, MET) with dates and `period_type` |
+| `mart_gdp_decomposition` | Quarterly GDP expenditure components (INS) |
 
 ## Notes & limitations
 
@@ -162,3 +166,6 @@ annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
   single `category` column, so region labels repeat across species;
   `mart_sector_indicators` deduplicates the identical rows, but that
   species/region context is not preserved.
+- IMF SDMX series keep their raw indicator codes (e.g. `TMG_CIF_XDC`) and
+  `unit_mult` scaling; `met` monthly trade is published at `unit_mult = 9`.
+  Blank indicator codes in `cgd` are labelled `TOTAL`.
