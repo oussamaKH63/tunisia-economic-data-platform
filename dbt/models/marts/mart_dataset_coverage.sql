@@ -47,6 +47,50 @@ imf as (
     group by dataset
 ),
 
+monetary as (
+    select
+        'monetary' as mart,
+        'monetary' as sector,
+        dataset,
+        count(*) as rows,
+        count(distinct indicator) as series,
+        count(distinct period_date) as periods,
+        string_agg(distinct period_type, ', ' order by period_type) as period_types,
+        min(period_date) as first_period,
+        max(period_date) as last_period,
+        min(extract(year from period_date))::int as first_year,
+        max(extract(year from period_date))::int as last_year,
+        count(*) filter (where value is null) as null_values,
+        string_agg(distinct unit, ', ' order by unit) as units,
+        string_agg(distinct scale, ', ' order by scale) as scales,
+        string_agg(distinct measure_type, ', ' order by measure_type) as measure_types,
+        max(source) as source
+    from {{ ref('mart_imf_monetary') }}
+    group by dataset
+),
+
+fiscal as (
+    select
+        'fiscal' as mart,
+        'fiscal' as sector,
+        dataset,
+        count(*) as rows,
+        count(distinct indicator) as series,
+        count(distinct period_date) as periods,
+        string_agg(distinct period_type, ', ' order by period_type) as period_types,
+        min(period_date) as first_period,
+        max(period_date) as last_period,
+        min(extract(year from period_date))::int as first_year,
+        max(extract(year from period_date))::int as last_year,
+        count(*) filter (where value is null) as null_values,
+        string_agg(distinct unit, ', ' order by unit) as units,
+        string_agg(distinct scale, ', ' order by scale) as scales,
+        string_agg(distinct measure_type, ', ' order by measure_type) as measure_types,
+        max(source) as source
+    from {{ ref('mart_imf_fiscal') }}
+    group by dataset
+),
+
 gdp as (
     select
         'gdp' as mart,
@@ -72,6 +116,10 @@ unioned as (
     select * from sector
     union all
     select * from imf
+    union all
+    select * from monetary
+    union all
+    select * from fiscal
     union all
     select * from gdp
 ),

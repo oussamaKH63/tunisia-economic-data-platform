@@ -113,6 +113,86 @@ models:
               values:
                 - monetary
 
+  - name: mart_imf_monetary
+    description: >
+      Tidy IMF monetary series (MFS) with dates, readable units and
+      indicator names.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: period_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - annual
+                - quarterly
+                - monthly
+      - name: period_date
+        data_tests:
+          - not_null
+      - name: value
+        data_tests:
+          - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - units
+                - thousands
+                - millions
+                - billions
+      - name: measure_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - monetary
+                - percentage
+
+  - name: mart_imf_fiscal
+    description: >
+      Tidy IMF Fiscal Monitor series for Tunisia, all as percent of GDP.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: period_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - annual
+      - name: period_date
+        data_tests:
+          - not_null
+      - name: value
+        data_tests:
+          - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+      - name: measure_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - percentage
+
   - name: mart_gdp_decomposition
     description: Quarterly GDP expenditure components (INS).
     columns:
@@ -147,6 +227,8 @@ models:
               values:
                 - sector
                 - imf
+                - monetary
+                - fiscal
                 - gdp
       - name: sector
         data_tests:

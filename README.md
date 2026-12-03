@@ -8,7 +8,7 @@ with dbt, and exposes them for analysis in Metabase.
 
 ```
 data/raw/ins/**            (CSV, XLSX)
-data/raw/ins/**            (IMF SDMX XML)
+data/raw/ins/**            (IMF SDMX XML: trade, labor, monetary, fiscal)
         │
         ▼
 ingestion/  (Polars readers → normalised, long-format data)
@@ -46,7 +46,8 @@ ingestion/
 dbt/
   models/staging/ staging views (one per source)
   models/marts/   analytics tables
-  seeds/          dataset + category unit metadata
+  seeds/          dataset, category and IMF indicator metadata
+scripts/          metadata generators (INS units, IMF indicator labels)
 docker-compose.yml  Postgres + Metabase
 requirements.txt
 ```
@@ -138,6 +139,8 @@ python -m unittest discover -s tests -t . -v
 | `stg_ins_wide_long` | All wide INS tables (9 sectors, 49 datasets) | sector × dataset × category × period |
 | `stg_gdp_decomposition` | INS GDP decomposition | component × quarter |
 | `stg_imf_long` | IMF SDMX (BOP6, CGD, EXD, IIP6, MET) | dataset × indicator × unit × period |
+| `stg_imf_mfs_long` | IMF SDMX monetary (MFS_MA, MFS_IR, MFS_CBS) | dataset × indicator × frequency × period |
+| `stg_imf_fiscal_long` | IMF Fiscal Monitor (FM) | indicator × year |
 
 `stg_ins_wide_long` unpivots every wide INS table (a `category` column plus one
 column per period) into long format and parses the mixed period labels:
@@ -161,6 +164,8 @@ with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
 | `mart_macro_overview` | Annual GDP, unemployment, employment, exports/imports, trade balance |
 | `mart_sector_indicators` | Tidy long series for all sectors, with `year`/`quarter`/`month` and typed `value` |
 | `mart_imf_series` | Tidy IMF series (BOP6, CGD, EXD, IIP6, MET) with dates and `period_type` |
+| `mart_imf_monetary` | Tidy IMF monetary series (broad money, money market rate, central bank survey) |
+| `mart_imf_fiscal` | Annual IMF Fiscal Monitor ratios for Tunisia (% of GDP) |
 | `mart_gdp_decomposition` | Quarterly GDP expenditure components (INS) |
 | `mart_dataset_coverage` | Per-dataset row counts, period range, units and a frequency-aware stale flag |
 
@@ -184,6 +189,17 @@ with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
 - The IMF `met` source mislabels a few recent months (reported in millions while
   the series says billions); `mart_imf_series` divides those by 1000 and a dbt
   test guards against outliers.
+- Monetary coverage comes from IMF MFS (`mfs_ma`, `mfs_ir`, `mfs_cbs`) and
+  fiscal coverage from the IMF Fiscal Monitor (`fm`). The money market rate
+  ends in 2018-04; broad money and the central bank survey reach the latest
+  month, and the Fiscal Monitor includes projections through 2031.
+- MFS levels arrive in base TND/USD units while `SCALE` states the
+  presentation multiplier; `mart_imf_monetary` divides levels by `10^SCALE`
+  and leaves percentage series unchanged.
+- Refresh the IMF monetary/fiscal XML with
+  `python scripts/download_imf_data.py`. `imf_indicator_labels` resolves IMF
+  indicator codes to names; regenerate it with
+  `python scripts/build_imf_indicator_labels.py`.
 - Unit metadata is taken from the INS CSV preambles; regenerate the seeds with
   `python scripts/build_dataset_metadata.py` if the raw files change.
 

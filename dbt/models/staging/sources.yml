@@ -16,6 +16,12 @@ sources:
       - name: exd
       - name: iip6
       - name: met
+      # Monetary (IMF SDMX)
+      - name: mfs_ma
+      - name: mfs_ir
+      - name: mfs_cbs
+      # Fiscal (IMF SDMX)
+      - name: fm
       # Agriculture
       - name: agricultural_product_harvested
       - name: aquaculture

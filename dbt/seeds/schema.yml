@@ -29,3 +29,18 @@ seeds:
       - name: category
         data_tests:
           - not_null
+
+  - name: imf_indicator_labels
+    description: >
+      Human-readable names for the IMF indicator codes used in the monetary
+      and fiscal marts, generated from the IMF SDMX codelists.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: indicator
+        data_tests:
+          - not_null
+      - name: indicator_name
+        data_tests:
+          - not_null

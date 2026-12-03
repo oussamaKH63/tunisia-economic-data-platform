@@ -1,6 +1,6 @@
 """Reader for IMF SDMX 2.1 structure-specific data files (the *.xml files).
 
-These files (BOP6, EMP, UEM, CGD, EXD, IIP6, MET) share one layout:
+These files share one layout:
 
     <message:StructureSpecificData>
       <message:Header>...</message:Header>
@@ -12,74 +12,63 @@ These files (BOP6, EMP, UEM, CGD, EXD, IIP6, MET) share one layout:
       </message:DataSet>
     </message:StructureSpecificData>
 
-Each Series carries the dimension attributes; each Obs is one
-observation of that series.
+Each Series carries the dimension attributes; each Obs is one observation of
+that series. Different dataflows use different attribute sets (for example
+COUNTRY/FREQUENCY/SCALE instead of REF_AREA/FREQ/UNIT_MULT), so every
+attribute is kept and its name normalised to snake_case.
 """
 
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 import polars as pl
 
 
+def _snake(name: str) -> str:
+    return re.sub(r"[^0-9a-zA-Z]+", "_", name).strip("_").lower()
+
+
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
 def read_imf_sdmx(file_path: str | Path) -> pl.DataFrame:
     """Parse an IMF SDMX 2.1 structure-specific XML file.
 
     Returns a long DataFrame with one row per observation:
-        - every Series attribute becomes a column (data_domain,
-          indicator, freq, counterpart_area, unit_mult, ...)
-        - plus 'time_period' and 'obs_value'.
+        - every Series attribute becomes a column (snake_case)
+        - plus 'time_period', 'obs_value' and 'time_period_raw'.
     """
     file_path = Path(file_path)
     root = ET.parse(file_path).getroot()
 
     rows = []
 
-    for series in root.iter("Series"):
-        attrs = dict(series.attrib)
-        for obs in series.iter("Obs"):
+    for series in root.iter():
+        if _local(series.tag) != "Series":
+            continue
+        attrs = {_snake(k): v for k, v in series.attrib.items()}
+        for obs in series:
+            if _local(obs.tag) != "Obs":
+                continue
             row = dict(attrs)
-            row.update(obs.attrib)
+            row.update({_snake(k): v for k, v in obs.attrib.items()})
             rows.append(row)
 
     if not rows:
         raise ValueError(f"No Series/Obs elements found in {file_path}")
 
     df = pl.DataFrame(rows, infer_schema_length=None)
+    df = df.rename({col: _snake(col) for col in df.columns})
 
-    # Normalise column names to snake_case.
-    rename = {}
-    for col in df.columns:
-        lower = col.lower()
-        if lower == "time_period":
-            rename[col] = "time_period"
-        elif lower == "obs_value":
-            rename[col] = "obs_value"
-        elif lower == "data_domain":
-            rename[col] = "data_domain"
-        elif lower == "indicator":
-            rename[col] = "indicator"
-        elif lower == "counterpart_area":
-            rename[col] = "counterpart_area"
-        elif lower == "freq":
-            rename[col] = "freq"
-        elif lower == "unit_mult":
-            rename[col] = "unit_mult"
-    df = df.rename(rename)
+    if "obs_value" in df.columns:
+        obs_value = pl.col("obs_value")
+        if df.schema["obs_value"] == pl.String:
+            obs_value = obs_value.str.replace(r"[^0-9.\-eE]", "", literal=False)
+        df = df.with_columns(obs_value.cast(pl.Float64, strict=False).alias("obs_value"))
 
-    # Type conversions.
-    obs_value = pl.col("obs_value")
-    if df.schema["obs_value"] == pl.String:
-        obs_value = obs_value.str.replace(r"[^0-9.\-eE]", "", literal=False)
+    if "unit_mult" in df.columns:
+        df = df.with_columns(pl.col("unit_mult").cast(pl.Int64, strict=False))
 
-    df = df.with_columns(
-        obs_value.cast(pl.Float64, strict=False).alias("obs_value"),
-        pl.col("unit_mult").cast(pl.Int64, strict=False),
-    )
-
-    # Parse the time period into a date, preserving frequency.
-    df = df.with_columns(
-        pl.col("time_period").alias("time_period_raw"),
-    )
-
-    return df
+    return df.with_columns(pl.col("time_period").alias("time_period_raw"))
