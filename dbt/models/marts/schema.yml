@@ -134,3 +134,38 @@ models:
       - name: measure_type
         data_tests:
           - not_null
+
+  - name: mart_dataset_coverage
+    description: >
+      One row per dataset with row counts, period ranges, units and a
+      frequency-aware staleness flag.
+    columns:
+      - name: mart
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - sector
+                - imf
+                - gdp
+      - name: sector
+        data_tests:
+          - not_null
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: rows
+        data_tests:
+          - not_null
+      - name: first_period
+        data_tests:
+          - not_null
+      - name: last_period
+        data_tests:
+          - not_null
+      - name: months_since_last
+        data_tests:
+          - not_null
+      - name: is_stale
+        data_tests:
+          - not_null

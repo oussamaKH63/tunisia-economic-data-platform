@@ -1,0 +1,98 @@
+-- One row per dataset with coverage and freshness metrics: how much data,
+-- which periods and units, how recent the last observation is, and whether
+-- it looks stale for its frequency.
+{{ config(materialized='table') }}
+
+with sector as (
+    select
+        'sector' as mart,
+        sector,
+        dataset,
+        count(*) as rows,
+        count(distinct category) as series,
+        count(distinct period_date) as periods,
+        string_agg(distinct period_type, ', ' order by period_type) as period_types,
+        min(period_date) as first_period,
+        max(period_date) as last_period,
+        min(extract(year from period_date))::int as first_year,
+        max(extract(year from period_date))::int as last_year,
+        count(*) filter (where value is null) as null_values,
+        string_agg(distinct unit, ', ' order by unit) as units,
+        string_agg(distinct scale, ', ' order by scale) as scales,
+        string_agg(distinct measure_type, ', ' order by measure_type) as measure_types,
+        max(source) as source
+    from {{ ref('mart_sector_indicators') }}
+    group by sector, dataset
+),
+
+imf as (
+    select
+        'imf' as mart,
+        'external' as sector,
+        dataset,
+        count(*) as rows,
+        count(distinct indicator) as series,
+        count(distinct period_date) as periods,
+        string_agg(distinct period_type, ', ' order by period_type) as period_types,
+        min(period_date) as first_period,
+        max(period_date) as last_period,
+        min(extract(year from period_date))::int as first_year,
+        max(extract(year from period_date))::int as last_year,
+        count(*) filter (where value is null) as null_values,
+        string_agg(distinct unit, ', ' order by unit) as units,
+        string_agg(distinct scale, ', ' order by scale) as scales,
+        string_agg(distinct measure_type, ', ' order by measure_type) as measure_types,
+        max(source) as source
+    from {{ ref('mart_imf_series') }}
+    group by dataset
+),
+
+gdp as (
+    select
+        'gdp' as mart,
+        'gdp' as sector,
+        'gdp_decomposition' as dataset,
+        count(*) as rows,
+        count(distinct component) as series,
+        count(distinct quarter) as periods,
+        'quarterly' as period_types,
+        min(quarter) as first_period,
+        max(quarter) as last_period,
+        min(year)::int as first_year,
+        max(year)::int as last_year,
+        count(*) filter (where value_mdt is null) as null_values,
+        max(unit) as units,
+        max(scale) as scales,
+        max(measure_type) as measure_types,
+        max(source) as source
+    from {{ ref('mart_gdp_decomposition') }}
+),
+
+unioned as (
+    select * from sector
+    union all
+    select * from imf
+    union all
+    select * from gdp
+),
+
+with_freshness as (
+    select
+        *,
+        current_date as as_of,
+        (
+            extract(year from age(current_date, last_period)) * 12
+            + extract(month from age(current_date, last_period))
+        )::int as months_since_last,
+        case
+            when period_types like '%monthly%' then 6
+            when period_types like '%quarterly%' then 12
+            else 24
+        end as stale_after_months
+    from unioned
+)
+
+select
+    *,
+    months_since_last > stale_after_months as is_stale
+from with_freshness

@@ -150,6 +150,10 @@ Both marts carry `unit`, `scale` (`units`/`thousands`/`millions`/`billions`),
 `category_unit_overrides` fixes categories whose unit differs from their
 dataset default (e.g. eggs in million pieces vs meat in tonnes).
 
+`mart_dataset_coverage` is the monitoring layer: for each dataset it records
+row counts, period range, units and `is_stale`, which compares the last period
+with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
+
 **Marts (tables, `analytics_marts`):**
 
 | Model | Description |
@@ -158,6 +162,7 @@ dataset default (e.g. eggs in million pieces vs meat in tonnes).
 | `mart_sector_indicators` | Tidy long series for all sectors, with `year`/`quarter`/`month` and typed `value` |
 | `mart_imf_series` | Tidy IMF series (BOP6, CGD, EXD, IIP6, MET) with dates and `period_type` |
 | `mart_gdp_decomposition` | Quarterly GDP expenditure components (INS) |
+| `mart_dataset_coverage` | Per-dataset row counts, period range, units and a frequency-aware stale flag |
 
 ## Notes & limitations
 
