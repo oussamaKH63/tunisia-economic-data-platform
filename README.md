@@ -46,6 +46,7 @@ ingestion/
 dbt/
   models/staging/ staging views (one per source)
   models/marts/   analytics tables
+  seeds/          dataset + category unit metadata
 docker-compose.yml  Postgres + Metabase
 requirements.txt
 ```
@@ -143,6 +144,12 @@ column per period) into long format and parses the mixed period labels:
 annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
 (`juin 2026`, `June 2025`, `février 2026`).
 
+Both marts carry `unit`, `scale` (`units`/`thousands`/`millions`/`billions`),
+`measure_type` and `source`. INS metadata is generated from the source
+`Unit :`/`Source :` headers into the `dataset_metadata` seed;
+`category_unit_overrides` fixes categories whose unit differs from their
+dataset default (e.g. eggs in million pieces vs meat in tonnes).
+
 **Marts (tables, `analytics_marts`):**
 
 | Model | Description |
@@ -172,6 +179,8 @@ annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
 - The IMF `met` source mislabels a few recent months (reported in millions while
   the series says billions); `mart_imf_series` divides those by 1000 and a dbt
   test guards against outliers.
+- Unit metadata is taken from the INS CSV preambles; regenerate the seeds with
+  `python scripts/build_dataset_metadata.py` if the raw files change.
 
 ### Data-quality coverage report
 

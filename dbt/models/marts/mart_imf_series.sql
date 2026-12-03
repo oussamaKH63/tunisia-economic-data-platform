@@ -58,6 +58,15 @@ select
     extract(year from period_date)::int as year,
     extract(quarter from period_date)::int as quarter,
     extract(month from period_date)::int as month,
-    value
+    value,
+    'TND' as unit,
+    case unit_mult
+        when 9 then 'billions'
+        when 6 then 'millions'
+        when 3 then 'thousands'
+        else 'units'
+    end as scale,
+    'monetary' as measure_type,
+    'IMF SDMX' as source
 from base
 where period_date is not null

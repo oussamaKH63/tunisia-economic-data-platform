@@ -40,6 +40,31 @@ models:
       - name: value
         data_tests:
           - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - units
+                - thousands
+                - millions
+                - billions
+      - name: measure_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - monetary
+                - count
+                - physical
+                - area
+                - percentage
+                - index
+                - duration
+                - ratio
 
   - name: mart_macro_overview
     description: Annual GDP, unemployment, employment and trade balance.
@@ -69,6 +94,24 @@ models:
       - name: period_date
         data_tests:
           - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - units
+                - thousands
+                - millions
+                - billions
+      - name: measure_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - monetary
 
   - name: mart_gdp_decomposition
     description: Quarterly GDP expenditure components (INS).
@@ -80,5 +123,14 @@ models:
         data_tests:
           - not_null
       - name: value_mdt
+        data_tests:
+          - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+      - name: measure_type
         data_tests:
           - not_null

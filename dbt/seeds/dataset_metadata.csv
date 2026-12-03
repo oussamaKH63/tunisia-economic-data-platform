@@ -1,0 +1,51 @@
+sector,dataset,unit,scale,measure_type,source
+agriculture,agricultural_product_harvested,tonnes,units,physical,Ministry of Agriculture
+agriculture,aquaculture,tonnes,units,physical,Directorate General for fisheries and aquaculture
+agriculture,distribution_of_agricultural_land_by_type_of_use,hectares,units,area,Ministry of Agriculture
+agriculture,distribution_of_livestock_by_region,count,units,count,Ministry of Agriculture
+agriculture,evolution_of_the_area_sown_to_cereals,hectares,units,area,Ministry of Agriculture
+agriculture,harvested_area,hectares,units,area,Ministry of Agriculture
+agriculture,livestock_number,count,units,count,Ministry of Agriculture
+agriculture,marine_fisheries_live_weight_in_tons,tonnes,units,physical,Directorate General for fisheries and aquaculture
+agriculture,poultry_farming,count,units,count,Ministry of Agriculture
+agriculture,production_and_utilization_of_milk_on_the_farm,tonnes,units,physical,Ministry of Agriculture
+agriculture,structural_data_for_agriculture,hectares,units,area,Ministry of Agriculture
+agriculture,total_production_of_meat_by_type,tonnes,units,physical,Ministry of Agriculture
+education,graduate_students,count,units,count,"Ministry of Higher Education, Scientific Research"
+education,regular_registered_students,count,units,count,"Ministry of Higher Education, Scientific Research"
+education,teaching_staff,count,units,count,"Ministry of Higher Education, Scientific Research"
+gdp,gdp_decomposition,TND million,millions,monetary,INS
+health,pharmacies,count,units,count,Ministry of Public Health
+health,private_health_infrastructure,count,units,count,Ministry of Public Health
+health,public_health_infrastructure,count,units,count,Ministry of Public Health
+infrastructure,general_indicators_of_infrastructure,percent,units,percentage,National Institute of Statistics
+labor,annual_evolution_of_the_minimum_wage_48_hours_plan,TND/hour,units,monetary,National Institute of Statistics
+labor,employed_by_industry,count,units,count,National Institute of Statistics
+labor,evolution_of_active_population_by_sex,count,units,count,National Institute of Statistics
+labor,evolution_of_job_placements_completed,count,units,count,National Agency for Employment and Independent Work
+labor,job_creation_evolution_by_sex,count,units,count,National Institute of Statistics
+labor,monthly_evolution_of_the_minimum_wage_48_hours_plan,TND/hour,units,monetary,National Institute of Statistics
+labor,received_job_requests,count,units,count,National Agency for Employment and Independent Work
+pci,evolution_de_l_indice_des_prix_a_la_consommation_familiale_selo,index,units,index,Institut National de la Statistique
+pci,indice_annuel_des_prix_a_la_consommation_familiale_ipc_2015_100,index,units,index,Institut National de la Statistique
+pci,indice_mensuel_des_prix_a_la_consommation_familiale_ipc_2015_10,index,units,index,Institut National de la Statistique
+pci,inflation_glissement_annuel,percent,units,percentage,Institut National de la Statistique
+pci,variations_des_indices_des_prix_a_la_consommation_ipc_2015_100,percent,units,percentage,Institut National de la Statistique
+social,extreme_poverty_rate_by_place_of_residence,percent,units,percentage,National Institute of Statistics
+social,general_data,count,units,count,National Institute of Statistics
+social,general_data_1,count,units,count,National Institute of Statistics
+social,housing_structures_by_type,percent,units,percentage,National Institute of Statistics
+social,poverty_rate_by_place_of_residence,percent,units,percentage,National Institute of Statistics
+tourism,average_length_of_stay_days,days,units,duration,Tunisian National Tourist Office (O.N.T.T)
+tourism,bed_capacity,thousand beds,thousands,count,Tunisian National Tourist Office (O.N.T.T)
+tourism,direct_tourism_jobs,thousand persons,thousands,count,Tunisian National Tourist Office (O.N.T.T)
+tourism,number_of_touristic_establishments,count,units,count,Tunisian National Tourist Office (O.N.T.T)
+tourism,touristic_foreign_exchange_earnings,TND million,millions,monetary,Tunisian National Tourist Office (O.N.T.T)
+trade,balance_commerciale_annuelle_millions_de_dinars,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,balance_commerciale_mensuelle_millions_de_dinars,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,balance_commerciale_par_type_d_utilisation_a_l_export,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,balance_commerciale_par_type_d_utilisation_a_l_import,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,export_selon_groupement_sectoriel_d_activite,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,export_selon_groupement_sectoriel_d_activite_cvs_cec,TND million,millions,monetary,Institut National de la Statistique
+trade,import_selon_groupement_sectoriel_d_activite,TND million,millions,monetary,Institut National de la Statistique (INS)
+trade,import_selon_groupement_sectoriel_d_activite_cvs_cec,TND million,millions,monetary,Institut National de la Statistique

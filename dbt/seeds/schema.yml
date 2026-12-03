@@ -1,0 +1,31 @@
+version: 2
+
+seeds:
+  - name: dataset_metadata
+    description: >
+      Unit, scale, measure type and source for every dataset, generated from
+      the INS CSV headers by scripts/build_dataset_metadata.py.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+          - unique
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+      - name: measure_type
+        data_tests:
+          - not_null
+
+  - name: category_unit_overrides
+    description: Categories whose unit differs from their dataset default.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: category
+        data_tests:
+          - not_null

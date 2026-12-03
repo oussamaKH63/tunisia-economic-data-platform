@@ -1,0 +1,11 @@
+dataset,category,unit,scale,measure_type
+general_data,Average number of households per occupied housing,households/housing,units,ratio
+general_data,Average number of persons per occupied housing,persons/housing,units,ratio
+general_data,Number of units (in thousands),units,thousands,count
+general_data_1,Average number of persons per household,persons/household,units,ratio
+general_data_1,Number of households (thousands),households,thousands,count
+general_data_1,Share of households owning a car (%),percent,units,percentage
+general_data_1,Share of households owning a fixed line (%),percent,units,percentage
+general_data_1,Share of households owning a television set (%),percent,units,percentage
+structural_data_for_agriculture,Number of farms,farms,units,count
+total_production_of_meat_by_type,Eggs (million pieces),million pieces,millions,count
