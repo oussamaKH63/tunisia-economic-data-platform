@@ -1,0 +1,5871 @@
+{
+  "generated_for": "58 curated datasets",
+  "datasets": {
+    "data/curated/agriculture/agricultural_product_harvested.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Total grain",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total root crops",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total fresh vegetables, including home garden products",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total fresh vegetables",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total fruit products including home gardens (with the exception of grapes and olives and dates)",
+          "populated_periods": 6,
+          "total_periods": 9,
+          "coverage_pct": 66.7,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Total citrus fruits",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Total grapes",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total Olive",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total Dates",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Total feed",
+          "populated_periods": 3,
+          "total_periods": 9,
+          "coverage_pct": 33.3,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2020,
+      "period_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "mean_coverage_pct": 50.0,
+      "worst_category": {
+        "name": "Total grain",
+        "coverage_pct": 33.3
+      }
+    },
+    "data/curated/agriculture/aquaculture.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Mussels Mediterranean",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Dorade Royal (Royal Coral)",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Seabass",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Mullet",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Shellfish (clams Manila)",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Bars (European seabass)",
+          "populated_periods": 2,
+          "total_periods": 8,
+          "coverage_pct": 25.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2008",
+          "latest_populated_year": 2008
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 83.3,
+      "worst_category": {
+        "name": "Bars (European seabass)",
+        "coverage_pct": 25.0
+      }
+    },
+    "data/curated/agriculture/distribution_of_agricultural_land_by_type_of_use.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Arable area",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Fallow",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Other land (cultivated)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Space, pastures and Allies",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Wood forest",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Cereal",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Fodder",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Vegetables",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Dry legumes",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Broad beans and févroles",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Small weight and poichiches",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Other legumes",
+          "populated_periods": 7,
+          "total_periods": 9,
+          "coverage_pct": 77.8,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Fruit Tree",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2021",
+          "latest_populated_year": 2021
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 94.0,
+      "worst_category": {
+        "name": "Other legumes",
+        "coverage_pct": 77.8
+      }
+    },
+    "data/curated/agriculture/distribution_of_livestock_by_region.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Cows",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "North",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Center",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "South",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Sheeps",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "North",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Center",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "South",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Goats",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "North",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "Center",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        },
+        {
+          "category": "South",
+          "populated_periods": 4,
+          "total_periods": 9,
+          "coverage_pct": 44.4,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2017",
+          "latest_populated_year": 2017
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 58.3,
+      "worst_category": {
+        "name": "North",
+        "coverage_pct": 44.4
+      }
+    },
+    "data/curated/agriculture/evolution_of_the_area_sown_to_cereals.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Durum",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Wheat",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Barley",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Triticale",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Durum",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/harvested_area.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Total grain",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Dried beans and legumes",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total root crops",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Nuts",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total fresh vegetables, including home garden products",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Total fruit products including home gardens (with the exception of grapes and olives and dates)",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Total citrus fruits",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Total grapes",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total Olive",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Dates",
+          "populated_periods": 7,
+          "total_periods": 8,
+          "coverage_pct": 87.5,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2013",
+          "latest_populated_year": 2013
+        },
+        {
+          "category": "Total industrial plants",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total Textile plants",
+          "populated_periods": 4,
+          "total_periods": 8,
+          "coverage_pct": 50.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2010",
+          "latest_populated_year": 2010
+        },
+        {
+          "category": "Raw tobacco",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total feed",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 92.9,
+      "worst_category": {
+        "name": "Total Textile plants",
+        "coverage_pct": 50.0
+      }
+    },
+    "data/curated/agriculture/livestock_number.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Total number of heads cows",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "The total number of sheeps",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "The total number of heads goats",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Total number of heads cows",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/marine_fisheries_live_weight_in_tons.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Trawl",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Fishing with lights",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Coastal",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Tuna",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Crustaceans (lobster)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Lagoon and Aquaculture",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Sponge",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Coral",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        },
+        {
+          "category": "Shell",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2020",
+          "latest_populated_year": 2020
+        }
+      ],
+      "dataset_latest_populated_year": 2020,
+      "period_years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Trawl",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/poultry_farming.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Chicken egg (Chicken dedicated to laying eggs)",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Chickens، roosters، race chair (chickens for fattening)",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Chicken egg (Chicken dedicated to laying eggs)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/production_and_utilization_of_milk_on_the_farm.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Cows",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Sheeps",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Cows",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/structural_data_for_agriculture.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Total utilized agricultural area (UAA)",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Total irrigated agricultural area",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Number of farms",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2007",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Total utilized agricultural area (UAA)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/agriculture/total_production_of_meat_by_type.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Cattle",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Sheep",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Goats",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Poultry",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Other meats",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Eggs (million pieces)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Cattle",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/education/graduate_students.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Teacher training and education science",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Arts",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "letters",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Business and administrative affairs",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "right",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Journalism and Information Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Social and behavioral sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Mathematics and statistics",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Computer Science and Telecommunications",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Life Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "physical Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Manufacturing and processing",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Architecture and building",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Engineering and engineering trades",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "veterinary Science",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Agriculture, forestry and fishery",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "health",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Environmental Protection",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Transport Services",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Social services",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Services to individuals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Teacher training and education science",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/education/regular_registered_students.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Teacher training and education science",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Arts",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "letters",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Business and administrative affairs",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "right",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Journalism and Information Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Social and behavioral sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Mathematics and statistics",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Computer Science and Telecommunications",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Life Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "physical Sciences",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Manufacturing and processing",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Architecture and building",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Engineering and engineering trades",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "veterinary Science",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Agriculture, forestry and fishery",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "health",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Environmental Protection",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Transport Services",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Social services",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Services to individuals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Teacher training and education science",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/education/teaching_staff.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "male",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        },
+        {
+          "category": "Female",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014",
+          "latest_populated_period": "2022",
+          "latest_populated_year": 2022
+        }
+      ],
+      "dataset_latest_populated_year": 2022,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "mean_coverage_pct": 94.5,
+      "worst_category": {
+        "name": "male",
+        "coverage_pct": 88.9
+      }
+    },
+    "data/curated/gdp/gdp_decomposition.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "Exportation  de biens et services",
+          "populated_periods": 67,
+          "total_periods": 67,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2010-01-01",
+          "latest_populated_period": "2026-07-01",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Solde Commercial",
+          "populated_periods": 67,
+          "total_periods": 67,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2010-01-01",
+          "latest_populated_period": "2026-07-01",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Importations de biens et services",
+          "populated_periods": 67,
+          "total_periods": 67,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2010-01-01",
+          "latest_populated_period": "2026-07-01",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Demande Intérieure",
+          "populated_periods": 67,
+          "total_periods": 67,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2010-01-01",
+          "latest_populated_period": "2026-07-01",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Produit Intérieur Brut PIB",
+          "populated_periods": 67,
+          "total_periods": 67,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2010-01-01",
+          "latest_populated_period": "2026-07-01",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Exportation  de biens et services",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/gdp/gdp_value_added.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "Total des valeurs ajoutées",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Production et distribution d'eau, assainissement et gestion des déchets",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Extraction du pétrole et du gaz naturel ",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres activités des ménages",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Activités financières et d'assurance",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Hébergement et restauration",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Administration publique et  défense",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Impôts nets de subventions sur les produits",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Commerce et réparation",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries diverses",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industrie du textile, de l’habillement et du cuir",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Produit Intérieur Brut ",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Santé humaine et action sociale ",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries chimiques",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Production et distribution de l'électricité et du gaz",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Activités non marchandes",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Transport et entreposage",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Extraction des produits miniers",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Enseignement ",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres services marchands",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Agriculture, sylviculture et pêche",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries agro-alimentaires",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industrie d'autre produits minéraux non métalliques",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Activités marchandes",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Information et communication",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Activités des organisations associatives",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries mécaniques et électriques",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Raffinage du pétrole",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Construction",
+          "populated_periods": 32,
+          "total_periods": 32,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2020",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Total des valeurs ajoutées",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/health/pharmacies.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Pharmacies",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Pharmacies: Category A (day).",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Pharmacies: Category B (night).",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Wholesale distributors",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 97.2,
+      "worst_category": {
+        "name": "Wholesale distributors",
+        "coverage_pct": 88.9
+      }
+    },
+    "data/curated/health/private_health_infrastructure.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Medical offices",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "clinics",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2012",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Dental offices",
+          "populated_periods": 7,
+          "total_periods": 9,
+          "coverage_pct": 77.8,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2012,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 88.9,
+      "worst_category": {
+        "name": "Dental offices",
+        "coverage_pct": 77.8
+      }
+    },
+    "data/curated/health/public_health_infrastructure.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "General hospitals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Institutes, centers and specialized hospitals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Regional hospitals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "District hospitals",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Basic health centers",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "General hospitals",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/infrastructure/general_indicators_of_infrastructure.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Electricity connection rate (in %)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Drinking water connection rate (in %)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Drinking water supply rate (in %)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Sewage network connection rate (communal areas in %)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Electricity connection rate (in %)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/annual_evolution_of_the_minimum_wage_48_hours_plan.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "48 hours plan / Week",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "40 hours plan / Week",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "48 hours plan / Week",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/emp.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "LE_PE_NUM",
+          "populated_periods": 15,
+          "total_periods": 15,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2011",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "LE_PE_NUM",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/employed_by_industry.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Distribution of employed population by industry",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Agriculture and Fishing",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Manufacturing Industries",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Non Manufacturing Industries",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Services",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Not Reported",
+          "populated_periods": 5,
+          "total_periods": 9,
+          "coverage_pct": 55.6,
+          "first_populated_period": "first-quarter 2024",
+          "latest_populated_period": "first-quarter 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 92.6,
+      "worst_category": {
+        "name": "Not Reported",
+        "coverage_pct": 55.6
+      }
+    },
+    "data/curated/labor/evolution_of_active_population_by_sex.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Evolution of Active population",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "third-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Male",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "third-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Female",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "third-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Evolution of Active population",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/evolution_of_job_placements_completed.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Realized investments by Sex",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "First work",
+          "populated_periods": 8,
+          "total_periods": 9,
+          "coverage_pct": 88.9,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "male",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Female",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 97.2,
+      "worst_category": {
+        "name": "First work",
+        "coverage_pct": 88.9
+      }
+    },
+    "data/curated/labor/job_creation_evolution_by_sex.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Evolution of job creation",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "second-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Male",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "second-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Female",
+          "populated_periods": 8,
+          "total_periods": 8,
+          "coverage_pct": 100.0,
+          "first_populated_period": "second-quarter 2024",
+          "latest_populated_period": "second-quarter 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Evolution of job creation",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/monthly_evolution_of_the_minimum_wage_48_hours_plan.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "48 hours plan / Week",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "June 2025",
+          "latest_populated_period": "February 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "40 hours plan / Week",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "June 2025",
+          "latest_populated_period": "February 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "48 hours plan / Week",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/received_job_requests.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Received job requests",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "First application",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "male",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        },
+        {
+          "category": "Female",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Received job requests",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/labor/uem.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "LU_PE_NUM",
+          "populated_periods": 15,
+          "total_periods": 15,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2011",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "LU_PE_NUM",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/pci/evolution_de_l_indice_des_prix_a_la_consommation_familiale_selon_l_annee_de_base_ipc.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Base (1962=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (1970=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (1977=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (1983=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (1990=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (2000=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (2005=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Base (2010=100)",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Base (1962=100)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/pci/indice_annuel_des_prix_a_la_consommation_familiale_ipc_2015_100.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Produits alimentaires et boissons non alcoolisées",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Boissons alcoolisées et tabac",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Articles d'habillement et chaussures",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Logement, eau, gaz, électricité et autres combustibles",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Meubles, articles de ménage et entretien courant du foyer",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Santé",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Transports",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Communications",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Loisirs et culture",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Enseignement",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Restaurants et hôtels",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Biens et services divers",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Ensemble",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Produits alimentaires et boissons non alcoolisées",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/pci/indice_mensuel_des_prix_a_la_consommation_familiale_ipc_2015_100.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Produits alimentaires et boissons non alcoolisées",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Boissons alcoolisées et tabac",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Articles d'habillement et chaussures",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Logement, eau, gaz, électricité et autres combustibles",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Meubles, articles de ménage et entretien courant du foyer",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Santé",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Transports",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Communications",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Loisirs et culture",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Enseignement",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Restaurants et hôtels",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Biens et services divers",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Ensemble",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Produits alimentaires et boissons non alcoolisées",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/pci/inflation_glissement_annuel.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Produits alimentaires et boissons non alcoolisées",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Boissons alcoolisées et tabac",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Articles d'habillement et chaussures",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Logement, eau, gaz, électricité et autres combustibles",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Meubles, articles de ménage et entretien courant du foyer",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Santé",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Transports",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Communications",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Loisirs et culture",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Enseignement",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Restaurants et hôtels",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Biens et services divers",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Ensemble",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Produits alimentaires et boissons non alcoolisées",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/pci/variations_des_indices_des_prix_a_la_consommation_ipc_2015_100.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Produits alimentaires et boissons non alcoolisées",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Boissons alcoolisées et tabac",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Articles d'habillement et chaussures",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Logement, eau, gaz, électricité et autres combustibles",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Meubles, articles de ménage et entretien courant du foyer",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Santé",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Transports",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Communications",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Loisirs et culture",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Enseignement",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Restaurants et hôtels",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Biens et services divers",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Ensemble",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Produits alimentaires et boissons non alcoolisées",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/social/extreme_poverty_rate_by_place_of_residence.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "The extreme poverty rate (%)",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        },
+        {
+          "category": "Communal area",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        },
+        {
+          "category": "Non-communal area",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        }
+      ],
+      "dataset_latest_populated_year": 2015,
+      "period_years": [
+        2000,
+        2005,
+        2010,
+        2015
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "The extreme poverty rate (%)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/social/general_data.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Number of units (in thousands)",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Average number of households per occupied housing",
+          "populated_periods": 6,
+          "total_periods": 7,
+          "coverage_pct": 85.7,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2009",
+          "latest_populated_year": 2009
+        },
+        {
+          "category": "Average number of persons per occupied housing",
+          "populated_periods": 6,
+          "total_periods": 7,
+          "coverage_pct": 85.7,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2009",
+          "latest_populated_year": 2009
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        1984,
+        1989,
+        1994,
+        1999,
+        2004,
+        2009,
+        2014
+      ],
+      "mean_coverage_pct": 90.5,
+      "worst_category": {
+        "name": "Average number of households per occupied housing",
+        "coverage_pct": 85.7
+      }
+    },
+    "data/curated/social/general_data_1.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Number of households (thousands)",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2014",
+          "latest_populated_year": 2014
+        },
+        {
+          "category": "Average number of persons per household",
+          "populated_periods": 6,
+          "total_periods": 7,
+          "coverage_pct": 85.7,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2011",
+          "latest_populated_year": 2011
+        },
+        {
+          "category": "Share of households owning a car (%)",
+          "populated_periods": 5,
+          "total_periods": 7,
+          "coverage_pct": 71.4,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2010",
+          "latest_populated_year": 2010
+        },
+        {
+          "category": "Share of households owning a fixed line (%)",
+          "populated_periods": 6,
+          "total_periods": 7,
+          "coverage_pct": 85.7,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2011",
+          "latest_populated_year": 2011
+        },
+        {
+          "category": "Share of households owning a television set (%)",
+          "populated_periods": 6,
+          "total_periods": 7,
+          "coverage_pct": 85.7,
+          "first_populated_period": "2006",
+          "latest_populated_period": "2011",
+          "latest_populated_year": 2011
+        }
+      ],
+      "dataset_latest_populated_year": 2014,
+      "period_years": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2014
+      ],
+      "mean_coverage_pct": 85.7,
+      "worst_category": {
+        "name": "Share of households owning a car (%)",
+        "coverage_pct": 71.4
+      }
+    },
+    "data/curated/social/housing_structures_by_type.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Modern housing (villas , apartments, ... )",
+          "populated_periods": 6,
+          "total_periods": 6,
+          "coverage_pct": 100.0,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2009",
+          "latest_populated_year": 2009
+        },
+        {
+          "category": "Traditional dwellings ( Arab house, Borj , houch .... )",
+          "populated_periods": 6,
+          "total_periods": 6,
+          "coverage_pct": 100.0,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2009",
+          "latest_populated_year": 2009
+        },
+        {
+          "category": "Housing rudimentary",
+          "populated_periods": 6,
+          "total_periods": 6,
+          "coverage_pct": 100.0,
+          "first_populated_period": "1984",
+          "latest_populated_period": "2009",
+          "latest_populated_year": 2009
+        }
+      ],
+      "dataset_latest_populated_year": 2009,
+      "period_years": [
+        1984,
+        1989,
+        1994,
+        1999,
+        2004,
+        2009
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Modern housing (villas , apartments, ... )",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/social/poverty_rate_by_place_of_residence.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Poverty rate (in %)",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        },
+        {
+          "category": "Communal area",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        },
+        {
+          "category": "Non-communal areas",
+          "populated_periods": 4,
+          "total_periods": 4,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2000",
+          "latest_populated_period": "2015",
+          "latest_populated_year": 2015
+        }
+      ],
+      "dataset_latest_populated_year": 2015,
+      "period_years": [
+        2000,
+        2005,
+        2010,
+        2015
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Poverty rate (in %)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/tourism/average_length_of_stay_days.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Average length of stay",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2015",
+          "latest_populated_period": "2023",
+          "latest_populated_year": 2023
+        }
+      ],
+      "dataset_latest_populated_year": 2023,
+      "period_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Average length of stay",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/tourism/bed_capacity.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Bed capacity",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Bed capacity",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/tourism/direct_tourism_jobs.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "direct jobs",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2015",
+          "latest_populated_period": "2023",
+          "latest_populated_year": 2023
+        }
+      ],
+      "dataset_latest_populated_year": 2023,
+      "period_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "direct jobs",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/tourism/number_of_touristic_establishments.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Number of Establishments",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2016",
+          "latest_populated_period": "2024",
+          "latest_populated_year": 2024
+        }
+      ],
+      "dataset_latest_populated_year": 2024,
+      "period_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Number of Establishments",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/tourism/touristic_foreign_exchange_earnings.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Currency Recipe",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2015",
+          "latest_populated_period": "2023",
+          "latest_populated_year": 2023
+        }
+      ],
+      "dataset_latest_populated_year": 2023,
+      "period_years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Currency Recipe",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/balance_commerciale_annuelle_millions_de_dinars.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Balance commerciale",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Exportations Totales",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Importations Totales",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Balance commerciale",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/balance_commerciale_mensuelle_millions_de_dinars.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Balance commerciale",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Exportations Totales",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Importations Totales",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "février 2026",
+          "latest_populated_period": "octobre 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Balance commerciale",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/balance_commerciale_par_type_d_utilisation_a_l_export.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Exports,Produits agricoles et alimentaires de base",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits énergétiques",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits miniers et phosphates",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Autres produits intermédiaires",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits d'équipement",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Autres produits de consommation",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Exports,Produits agricoles et alimentaires de base",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/balance_commerciale_par_type_d_utilisation_a_l_import.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Imports , Produits agricoles et alimentaires de base",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits énergétiques",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits miniers et phosphates",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Autres produits intermédiaires",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Produits d'équipement",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "Autres produits de consommation",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2017",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Imports , Produits agricoles et alimentaires de base",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/bop6.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "BXIS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BMIP_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BFD_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BMIS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BMCA_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BMS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BOP_BP6_XDC",
+          "populated_periods": 40,
+          "total_periods": 43,
+          "coverage_pct": 93.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BG_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BMG_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BFP_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BFRA_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BXS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BK_CD_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BIP_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BCA_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BXG_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BXIP_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BIS_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BXCA_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BK_DB_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BFO_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "BK_BP6_XDC",
+          "populated_periods": 43,
+          "total_periods": 43,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018",
+          "latest_populated_period": "2026-Q3",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 99.7,
+      "worst_category": {
+        "name": "BOP_BP6_XDC",
+        "coverage_pct": 93.0
+      }
+    },
+    "data/curated/trade/cgd.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "GCDDB_S_XDC",
+          "populated_periods": 97,
+          "total_periods": 97,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDF_OTH_XDC",
+          "populated_periods": 92,
+          "total_periods": 92,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDF_YEN_XDC",
+          "populated_periods": 92,
+          "total_periods": 92,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDF_USD_XDC",
+          "populated_periods": 96,
+          "total_periods": 96,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDF_XDC",
+          "populated_periods": 97,
+          "total_periods": 97,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "None",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2024-Q2",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDF_EUR_XDC",
+          "populated_periods": 96,
+          "total_periods": 96,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDFLO_XDC",
+          "populated_periods": 95,
+          "total_periods": 95,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCD_XDC",
+          "populated_periods": 95,
+          "total_periods": 95,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDD_XDC",
+          "populated_periods": 97,
+          "total_periods": 97,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "TUN_CGD_OGD_XDC",
+          "populated_periods": 91,
+          "total_periods": 91,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "GCDDLO_XDC",
+          "populated_periods": 97,
+          "total_periods": 97,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2002-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "GCDDB_S_XDC",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/exd.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "DG_SL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_L_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DILD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_LD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DILA_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_SC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_SO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_LS_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_SL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_L_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_LO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_LL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DIL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_LO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_LC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_SR_BP6_XDC",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2024-Q2",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_SR_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_LL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_S_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_S_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_S_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_SD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_LC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_SC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_SO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_SD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DIL_A_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_SD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_LD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_LS_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_LL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_L_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_LO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_SD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_SL_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2019-Q3",
+          "latest_populated_year": 2019
+        },
+        {
+          "category": "DODC_SO_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DCB_SL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_LC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_LD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_S_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DG_SC_BP6_XDC",
+          "populated_periods": 9,
+          "total_periods": 9,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2024-Q2",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_L_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "D_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_SC_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODS_LD_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "DODC_LL_BP6_XDC",
+          "populated_periods": 34,
+          "total_periods": 34,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2018-Q1",
+          "latest_populated_period": "2026-Q2",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "DG_SL_BP6_XDC",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/export_selon_groupement_sectoriel_d_activite.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Agriculture et industries agro-alimentaires",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Energie et lubrifiants",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Mines, phosphates et dérivés",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Textiles, habillements et cuirs",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries mécaniques et électriques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres industries mécaniques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries électriques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres industries manufacturières",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Ensemble des produits",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Agriculture et industries agro-alimentaires",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/export_selon_groupement_sectoriel_d_activite_cvs_cec.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Agriculture et Industries Agroalimentaires (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Energie et Lubrifiants (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Mines, Phosphates et Derivés (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Textiles, Habillements et cuirs (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Textiles, Habillements  (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Cuirs et Chaussures (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Industries Mécaniques et Electriques (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Autres Industries Mécaniques (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Industries Electriques (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Autres Industries Manufacturières (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Ensemble des Produits (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        }
+      ],
+      "dataset_latest_populated_year": 2023,
+      "period_years": [
+        2022,
+        2023
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Agriculture et Industries Agroalimentaires (CVS)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/iip6.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "ILPEDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROCDMA_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAORCB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "I_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOPCB_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOR_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDCB_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAORDC_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOTONF_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROS_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IADE_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPEOF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDDC_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROCDO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAORDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNG_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IARSDR_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDG_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILDE_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAP_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILP_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROSD_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPECB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IARIMF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAORCB_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNG_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOPDC_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDCB_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IL_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAPE_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNDC_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOTONF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNCBIMF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDDC_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IA_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOPDC_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPE_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNCB_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IADED_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROCD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNO_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IARMG_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNG_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOT_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IARMGGB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAPECB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOSDR_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOT_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPEO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOPDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOPCB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOTO_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOTO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOTO_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOTONF_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOCDDC_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAR_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOTO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNGIMF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOP_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDCB_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDDC_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDCB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDCB_S_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOCDDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOCD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPDG_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IARO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILPEONF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILDED_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNDC_L_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAROSD_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOCDCB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILO_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLN_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAPEDC_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "ILOLNCB_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        },
+        {
+          "category": "IAOTONF_BP6_XDC",
+          "populated_periods": 7,
+          "total_periods": 7,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2019",
+          "latest_populated_period": "2025",
+          "latest_populated_year": 2025
+        }
+      ],
+      "dataset_latest_populated_year": 2025,
+      "period_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "ILPEDC_BP6_XDC",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/import_selon_groupement_sectoriel_d_activite.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Agriculture et industries agro-alimentaires",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Energie et lubrifiants",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Mines, phosphates et dérivés",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Textiles, habillements et cuirs",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries mécaniques et électriques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres industries mécaniques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Industries électriques",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Autres industries manufacturières",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "Ensemble des produits",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2025",
+          "latest_populated_period": "août 2026",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Agriculture et industries agro-alimentaires",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/import_selon_groupement_sectoriel_d_activite_cvs_cec.parquet": {
+      "shape": "wide",
+      "categories": [
+        {
+          "category": "Agriculture et Industries Agroalimentaires (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Energie et Lubrifiants (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Mines, Phosphates et Derivés (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Textiles, Habillements et cuirs (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Textiles, Habillements  (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Cuirs et Chaussures (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Industries Mécaniques et Elect. (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Autres Industries Mécaniques (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Industries Electriques (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Autres Industries Manufacturières (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        },
+        {
+          "category": "Ensemble des Produits (CVS)",
+          "populated_periods": 12,
+          "total_periods": 12,
+          "coverage_pct": 100.0,
+          "first_populated_period": "septembre 2022",
+          "latest_populated_period": "août 2023",
+          "latest_populated_year": 2023
+        }
+      ],
+      "dataset_latest_populated_year": 2023,
+      "period_years": [
+        2022,
+        2023
+      ],
+      "mean_coverage_pct": 100.0,
+      "worst_category": {
+        "name": "Agriculture et Industries Agroalimentaires (CVS)",
+        "coverage_pct": 100.0
+      }
+    },
+    "data/curated/trade/met.parquet": {
+      "shape": "long",
+      "categories": [
+        {
+          "category": "TMG_CIF_XDC",
+          "populated_periods": 141,
+          "total_periods": 144,
+          "coverage_pct": 97.9,
+          "first_populated_period": "2014-01",
+          "latest_populated_period": "2026-09",
+          "latest_populated_year": 2026
+        },
+        {
+          "category": "TXG_FOB_XDC",
+          "populated_periods": 144,
+          "total_periods": 144,
+          "coverage_pct": 100.0,
+          "first_populated_period": "2014-01",
+          "latest_populated_period": "2026-09",
+          "latest_populated_year": 2026
+        }
+      ],
+      "dataset_latest_populated_year": 2026,
+      "period_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "mean_coverage_pct": 99.0,
+      "worst_category": {
+        "name": "TMG_CIF_XDC",
+        "coverage_pct": 97.9
+      }
+    }
+  }
+}

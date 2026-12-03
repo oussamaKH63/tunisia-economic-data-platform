@@ -33,7 +33,13 @@ with base as (
             when 'Q' then 'quarterly'
             when 'M' then 'monthly'
         end as period_type,
-        obs_value as value
+        case
+            -- The IMF MET source reports a few months in millions while the
+            -- series metadata says UNIT_MULT=9 (billions). Correct values are
+            -- ~2-9 and the bad months are ~4000-9000, so scale those down.
+            when dataset = 'met' and abs(obs_value) >= 1000 then obs_value / 1000.0
+            else obs_value
+        end as value
     from {{ ref('stg_imf_long') }}
     where time_period is not null
 )

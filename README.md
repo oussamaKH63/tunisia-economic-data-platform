@@ -169,3 +169,20 @@ annual (`2020`), quarterly (`T1-2020`, `first-quarter 2024`) and monthly
 - IMF SDMX series keep their raw indicator codes (e.g. `TMG_CIF_XDC`) and
   `unit_mult` scaling; `met` monthly trade is published at `unit_mult = 9`.
   Blank indicator codes in `cgd` are labelled `TOTAL`.
+- The IMF `met` source mislabels a few recent months (reported in millions while
+  the series says billions); `mart_imf_series` divides those by 1000 and a dbt
+  test guards against outliers.
+
+### Data-quality coverage report
+
+Measures how complete each curated dataset actually is (populated cells vs
+`--` placeholders) and flags stale series:
+
+```powershell
+python -m ingestion.coverage                     # report to console + docs/coverage_report.json
+python -m ingestion.coverage --min-coverage 95    # exit 1 if any dataset is below 95%
+```
+
+Flags: `LOW-COVERAGE` (mean < 50%), `PARTIAL` (mean < 80%), `STALE` (no data
+in the last 3+ years). The per-category detail (coverage %, first/latest
+populated period) is in `docs/coverage_report.json`.
