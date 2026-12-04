@@ -10,6 +10,7 @@ Files not covered here fall back to the generic CSV reader.
 
 from pathlib import Path
 
+from ingestion.bct import read_bct_export
 from ingestion.imf_sdmx import read_imf_sdmx
 from ingestion.ins_csv import read_ins_csv
 from ingestion.ins_xlsx import (
@@ -54,6 +55,16 @@ class INSCsv:
         return f"{path.stem.lower()}.parquet"
 
 
+class BCTExport:
+    reader = staticmethod(read_bct_export)
+    output = None  # one parquet per source file
+    dataset = "bct"
+
+    @staticmethod
+    def output_for(path: Path) -> str:
+        return f"{path.stem.lower()}.parquet"
+
+
 def reader_for(path: Path) -> tuple:
     """Pick the right reader class for a raw file.
 
@@ -63,6 +74,9 @@ def reader_for(path: Path) -> tuple:
 
     if suffix == ".xml":
         return IMFSdmx, {}
+
+    if suffix == ".html":
+        return BCTExport, {}
 
     if suffix == ".xlsx":
         # GDP workbooks carry two sheets; both readers are applied

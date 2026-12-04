@@ -193,6 +193,8 @@ def classify_and_report(path: Path, relative_path: str) -> dict:
         return report_wide(df, relative_path)
     if "obs_value" in cols:  # IMF SDMX
         return report_long(df, "obs_value", ["indicator"], "time_period")
+    if "series" in cols and "value" in cols and "period_date" in cols:  # BCT
+        return report_long(df, "value", ["dataset", "series"], "period_date")
     if "value_mdt" in cols and "period" in cols:  # GDP value added
         return report_long(df, "value_mdt", ["industry"], "period")
     if "value_mdt" in cols and "quarter" in cols:  # GDP decomposition

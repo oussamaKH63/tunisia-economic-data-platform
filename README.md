@@ -9,6 +9,7 @@ with dbt, and exposes them for analysis in Metabase.
 ```
 data/raw/ins/**            (CSV, XLSX)
 data/raw/ins/**            (IMF SDMX XML: trade, labor, monetary, fiscal)
+data/raw/ins/bct/**        (BCT HTML table exports)
         │
         ▼
 ingestion/  (Polars readers → normalised, long-format data)
@@ -40,6 +41,7 @@ ingestion/
   ins_csv.py      INS CSV reader (skips metadata, finds the header)
   ins_xlsx.py     GDP quarterly Excel workbooks (value added + decomposition)
   imf_sdmx.py     IMF SDMX 2.1 XML reader (BOP6, EMP, UEM, ...)
+  bct.py          BCT HTML table reader (policy rate, FX, monetary aggregates)
   registry.py     file → reader mapping
   pipeline.py     raw → data/curated/*.parquet
   db.py           data/curated/*.parquet → Postgres `raw` schema
@@ -141,6 +143,7 @@ python -m unittest discover -s tests -t . -v
 | `stg_imf_long` | IMF SDMX (BOP6, CGD, EXD, IIP6, MET) | dataset × indicator × unit × period |
 | `stg_imf_mfs_long` | IMF SDMX monetary (MFS_MA, MFS_IR, MFS_CBS) | dataset × indicator × frequency × period |
 | `stg_imf_fiscal_long` | IMF Fiscal Monitor (FM) | indicator × year |
+| `stg_bct_long` | BCT HTML exports (policy rate, TMM, FX, monetary aggregates) | dataset × series × period |
 
 `stg_ins_wide_long` unpivots every wide INS table (a `category` column plus one
 column per period) into long format and parses the mixed period labels:
@@ -155,7 +158,7 @@ dataset default (e.g. eggs in million pieces vs meat in tonnes).
 
 `mart_dataset_coverage` is the monitoring layer: for each dataset it records
 row counts, period range, units and `is_stale`, which compares the last period
-with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
+with a frequency-aware threshold (1 month daily, 6 monthly, 12 quarterly, 24 annual).
 
 **Marts (tables, `analytics_marts`):**
 
@@ -166,6 +169,7 @@ with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
 | `mart_imf_series` | Tidy IMF series (BOP6, CGD, EXD, IIP6, MET) with dates and `period_type` |
 | `mart_imf_monetary` | Tidy IMF monetary series (broad money, money market rate, central bank survey) |
 | `mart_imf_fiscal` | Annual IMF Fiscal Monitor ratios for Tunisia (% of GDP) |
+| `mart_bct_indicators` | Tidy BCT policy rate, TMM, exchange rates and monetary aggregates |
 | `mart_gdp_decomposition` | Quarterly GDP expenditure components (INS) |
 | `mart_dataset_coverage` | Per-dataset row counts, period range, units and a frequency-aware stale flag |
 
@@ -189,10 +193,10 @@ with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
 - The IMF `met` source mislabels a few recent months (reported in millions while
   the series says billions); `mart_imf_series` divides those by 1000 and a dbt
   test guards against outliers.
-- Monetary coverage comes from IMF MFS (`mfs_ma`, `mfs_ir`, `mfs_cbs`) and
-  fiscal coverage from the IMF Fiscal Monitor (`fm`). The money market rate
-  ends in 2018-04; broad money and the central bank survey reach the latest
-  month, and the Fiscal Monitor includes projections through 2031.
+- Monetary coverage comes from IMF MFS (`mfs_ma`, `mfs_ir`, `mfs_cbs`), BCT
+  and the IMF Fiscal Monitor (`fm`). The IMF money-market rate ends in
+  2018-04, but the BCT TMM series now covers the current month; the Fiscal
+  Monitor includes projections through 2031.
 - MFS levels arrive in base TND/USD units while `SCALE` states the
   presentation multiplier; `mart_imf_monetary` divides levels by `10^SCALE`
   and leaves percentage series unchanged.
@@ -200,6 +204,14 @@ with a frequency-aware threshold (6 months monthly, 12 quarterly, 24 annual).
   `python scripts/download_imf_data.py`. `imf_indicator_labels` resolves IMF
   indicator codes to names; regenerate it with
   `python scripts/build_imf_indicator_labels.py`.
+- BCT current indicators come from the BCT statistics site (`PL203260` policy
+  rate, `PL203105` TMM, `PL203130` daily exchange rates, `PL203276` monetary
+  aggregates and central-bank balance sheet). Refresh them with
+  `python scripts/download_bct_data.py`; the HTML exports are parsed by
+  `ingestion/bct.py`. Monetary levels are in millions of TND, rates in percent,
+  and exchange rates in TND per quoted unit (JPY per 1000, MAD per 10). Zero
+  placeholders in the rate/FX series are dropped and monthly periods are
+  stored on the first of the month.
 - Unit metadata is taken from the INS CSV preambles; regenerate the seeds with
   `python scripts/build_dataset_metadata.py` if the raw files change.
 

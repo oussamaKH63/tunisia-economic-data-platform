@@ -20,6 +20,11 @@ class RegistryTest(unittest.TestCase):
         self.assertEqual(rc.__name__, "GDPValueAdded")
         self.assertEqual(kwargs["also"].__name__, "GDPDecomposition")
 
+    def test_reader_for_html(self):
+        rc, kwargs = reader_for(Path("bct_policy_rate.html"))
+        self.assertEqual(rc.__name__, "BCTExport")
+        self.assertEqual(kwargs, {})
+
     def test_reader_for_unsupported(self):
         self.assertEqual(reader_for(Path("x.txt")), (None, None))
 

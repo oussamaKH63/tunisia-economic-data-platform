@@ -193,6 +193,55 @@ models:
               values:
                 - percentage
 
+  - name: mart_bct_indicators
+    description: >
+      Tidy BCT series: policy rate, money-market rate, exchange rates and the
+      monetary aggregates / central-bank balance sheet.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - bct_policy_rate
+                - bct_money_market_rate
+                - bct_exchange_rates
+                - bct_monetary_aggregates
+      - name: series
+        data_tests:
+          - not_null
+      - name: period_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - monthly
+                - daily
+      - name: period_date
+        data_tests:
+          - not_null
+      - name: value
+        data_tests:
+          - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: scale
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - units
+                - millions
+      - name: measure_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              values:
+                - percentage
+                - monetary
+                - ratio
+
   - name: mart_gdp_decomposition
     description: Quarterly GDP expenditure components (INS).
     columns:
@@ -229,6 +278,7 @@ models:
                 - imf
                 - monetary
                 - fiscal
+                - bct
                 - gdp
       - name: sector
         data_tests:

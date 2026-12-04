@@ -22,6 +22,11 @@ sources:
       - name: mfs_cbs
       # Fiscal (IMF SDMX)
       - name: fm
+      # BCT (HTML table exports)
+      - name: bct_policy_rate
+      - name: bct_money_market_rate
+      - name: bct_exchange_rates
+      - name: bct_monetary_aggregates
       # Agriculture
       - name: agricultural_product_harvested
       - name: aquaculture

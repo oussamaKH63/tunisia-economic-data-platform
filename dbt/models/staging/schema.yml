@@ -26,3 +26,16 @@ models:
       - name: value_mdt
         data_tests:
           - not_null
+
+  - name: stg_bct_long
+    description: Long-format union of the BCT HTML table exports.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+      - name: series
+        data_tests:
+          - not_null
+      - name: period_date
+        data_tests:
+          - not_null
