@@ -5,7 +5,12 @@ from pathlib import Path
 import openpyxl
 import polars as pl
 
-from ingestion.ins_xlsx import read_gdp_decomposition, read_gdp_value_added
+from ingestion.ins_xlsx import (
+    _repair_periods,
+    read_gdp_decomposition,
+    read_gdp_value_added,
+)
+from ingestion.pipeline import _workbook_vintage
 
 
 def _build_workbook(path: Path) -> None:
@@ -39,6 +44,34 @@ def _build_workbook(path: Path) -> None:
     dc.append(["2020-04-01 00:00:00", 20500.0, 21500.0, -1000.0, 5100.0, 6100.0])
 
     wb.save(path)
+
+
+class GdpPeriodTest(unittest.TestCase):
+    def test_mislabelled_quarter_is_repaired_from_position(self):
+        # INS labels the 2023-Q3 column 'T3-2022'.
+        header = [None, "2022-Q3", "2022-Q4", "2022",
+                  "2023-Q1", "2023-Q2", "2022-Q3", "2023-Q4", "2023"]
+
+        self.assertEqual(
+            _repair_periods(header),
+            [None, "2022-Q3", "2022-Q4", "2022",
+             "2023-Q1", "2023-Q2", "2023-Q3", "2023-Q4", "2023"],
+        )
+
+    def test_unresolvable_repeats_raise(self):
+        for header in (["2022-Q1", "2022-Q1", "2022-Q2"], ["2022", "2022"]):
+            with self.subTest(header=header), self.assertRaises(ValueError):
+                _repair_periods(header)
+
+    def test_workbooks_sort_by_release_not_name(self):
+        names = ["VA_PIB_Croissance_T3_2026.xlsx", "VA_PIB_Croissance_T4_2025.xlsx",
+                 "VA PIB Croissance T1_2025.xlsx"]
+
+        ordered = sorted(map(Path, names), key=_workbook_vintage)
+
+        self.assertEqual([p.name for p in ordered], names[::-1])
+        with self.assertRaises(ValueError):
+            _workbook_vintage(Path("gdp_final.xlsx"))
 
 
 class GdpXlsxReaderTest(unittest.TestCase):

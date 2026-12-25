@@ -1,4 +1,5 @@
 dataset,category,unit,scale,measure_type
+agricultural_product_harvested,Total grain,thousand tonnes,thousands,physical
 general_data,Average number of households per occupied housing,households/housing,units,ratio
 general_data,Average number of persons per occupied housing,persons/housing,units,ratio
 general_data,Number of units (in thousands),units,thousands,count

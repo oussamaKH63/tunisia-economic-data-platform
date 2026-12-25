@@ -183,6 +183,11 @@ with a frequency-aware threshold (1 month daily, 6 monthly, 12 quarterly, 24 ann
 - The GDP Excel sheet stacks value-added levels, annual growth, and quarterly
   growth blocks under identical industry names; the reader keeps only the
   levels block.
+- Every GDP workbook labels its 2023-Q3 column `T3-2022`; the reader repairs
+  the label from its position and raises on any repeat it cannot resolve. When
+  releases overlap, the newest one (`Tn_YYYY` in the file name) wins.
+- Some INS headers understate the unit (e.g. "Number" for thousands of
+  persons). `scripts/build_dataset_metadata.py` overrides those datasets.
 - `distribution_of_livestock_by_region` packs species and region rows into the
   single `category` column, so region labels repeat across species;
   `mart_sector_indicators` deduplicates the identical rows, but that

@@ -1,13 +1,13 @@
 sector,dataset,unit,scale,measure_type,source
 agriculture,agricultural_product_harvested,tonnes,units,physical,Ministry of Agriculture
 agriculture,aquaculture,tonnes,units,physical,Directorate General for fisheries and aquaculture
-agriculture,distribution_of_agricultural_land_by_type_of_use,hectares,units,area,Ministry of Agriculture
-agriculture,distribution_of_livestock_by_region,count,units,count,Ministry of Agriculture
-agriculture,evolution_of_the_area_sown_to_cereals,hectares,units,area,Ministry of Agriculture
+agriculture,distribution_of_agricultural_land_by_type_of_use,thousand hectares,thousands,area,Ministry of Agriculture
+agriculture,distribution_of_livestock_by_region,thousand head,thousands,count,Ministry of Agriculture
+agriculture,evolution_of_the_area_sown_to_cereals,thousand hectares,thousands,area,Ministry of Agriculture
 agriculture,harvested_area,hectares,units,area,Ministry of Agriculture
-agriculture,livestock_number,count,units,count,Ministry of Agriculture
+agriculture,livestock_number,thousand head,thousands,count,Ministry of Agriculture
 agriculture,marine_fisheries_live_weight_in_tons,tonnes,units,physical,Directorate General for fisheries and aquaculture
-agriculture,poultry_farming,count,units,count,Ministry of Agriculture
+agriculture,poultry_farming,thousand head,thousands,count,Ministry of Agriculture
 agriculture,production_and_utilization_of_milk_on_the_farm,tonnes,units,physical,Ministry of Agriculture
 agriculture,structural_data_for_agriculture,hectares,units,area,Ministry of Agriculture
 agriculture,total_production_of_meat_by_type,tonnes,units,physical,Ministry of Agriculture
@@ -20,10 +20,10 @@ health,private_health_infrastructure,count,units,count,Ministry of Public Health
 health,public_health_infrastructure,count,units,count,Ministry of Public Health
 infrastructure,general_indicators_of_infrastructure,percent,units,percentage,National Institute of Statistics
 labor,annual_evolution_of_the_minimum_wage_48_hours_plan,TND/hour,units,monetary,National Institute of Statistics
-labor,employed_by_industry,count,units,count,National Institute of Statistics
-labor,evolution_of_active_population_by_sex,count,units,count,National Institute of Statistics
+labor,employed_by_industry,thousand persons,thousands,count,National Institute of Statistics
+labor,evolution_of_active_population_by_sex,thousand persons,thousands,count,National Institute of Statistics
 labor,evolution_of_job_placements_completed,count,units,count,National Agency for Employment and Independent Work
-labor,job_creation_evolution_by_sex,count,units,count,National Institute of Statistics
+labor,job_creation_evolution_by_sex,thousand persons,thousands,count,National Institute of Statistics
 labor,monthly_evolution_of_the_minimum_wage_48_hours_plan,TND/hour,units,monetary,National Institute of Statistics
 labor,received_job_requests,count,units,count,National Agency for Employment and Independent Work
 pci,evolution_de_l_indice_des_prix_a_la_consommation_familiale_selo,index,units,index,Institut National de la Statistique

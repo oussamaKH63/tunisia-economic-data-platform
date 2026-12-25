@@ -57,8 +57,20 @@ UNIT_MAP = {
     "(2015 = 100)": ("index", "units", "index"),
 }
 
-# Datasets whose header unit does not describe the observation values.
+# Datasets whose header unit does not describe the observation values. Several
+# INS headers say "Number" or "hectar" while the figures are in thousands.
 DATASET_OVERRIDES = {
+    "distribution_of_agricultural_land_by_type_of_use":
+        ("thousand hectares", "thousands", "area"),
+    "evolution_of_the_area_sown_to_cereals":
+        ("thousand hectares", "thousands", "area"),
+    "distribution_of_livestock_by_region": ("thousand head", "thousands", "count"),
+    "livestock_number": ("thousand head", "thousands", "count"),
+    "poultry_farming": ("thousand head", "thousands", "count"),
+    "employed_by_industry": ("thousand persons", "thousands", "count"),
+    "evolution_of_active_population_by_sex":
+        ("thousand persons", "thousands", "count"),
+    "job_creation_evolution_by_sex": ("thousand persons", "thousands", "count"),
     "inflation_glissement_annuel": ("percent", "units", "percentage"),
     "variations_des_indices_des_prix_a_la_consommation_ipc_2015_100":
         ("percent", "units", "percentage"),
@@ -66,6 +78,9 @@ DATASET_OVERRIDES = {
 
 # (dataset, category) -> (unit, scale, measure_type)
 CATEGORY_OVERRIDES = {
+    # The other rows of this table really are in tonnes.
+    ("agricultural_product_harvested", "Total grain"):
+        ("thousand tonnes", "thousands", "physical"),
     ("total_production_of_meat_by_type", "Eggs (million pieces)"):
         ("million pieces", "millions", "count"),
     ("structural_data_for_agriculture", "Number of farms"):

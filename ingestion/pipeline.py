@@ -69,6 +69,14 @@ def _slug(name: str) -> str:
     return name.strip("_")
 
 
+def _workbook_vintage(path: Path) -> tuple[int, int]:
+    """(year, quarter) of a GDP workbook, e.g. '..._T3_2026.xlsx' -> (2026, 3)."""
+    match = re.search(r"T([1-4])[ _-](\d{4})$", path.stem)
+    if match is None:
+        raise ValueError(f"No Tn_YYYY release in workbook name: {path.name}")
+    return int(match.group(2)), int(match.group(1))
+
+
 def _write_parquet(df: pl.DataFrame, dest: Path, label: str) -> int:
     dest.parent.mkdir(parents=True, exist_ok=True)
     df.write_parquet(dest)
@@ -137,8 +145,12 @@ def _run_gdp(
     dry_run: bool,
 ) -> list[tuple[str, int, str]]:
     """Merge all GDP workbooks into two parquet files."""
-    gdp_files = sorted((RAW_DIR / "gdp").glob("*.xlsx"))
     results = []
+    try:
+        # Oldest release first, so the newest one wins the dedup below.
+        gdp_files = sorted((RAW_DIR / "gdp").glob("*.xlsx"), key=_workbook_vintage)
+    except ValueError as exc:
+        return [("gdp", 0, f"ERROR: {exc}")]
 
     if dry_run:
         for f in gdp_files:
@@ -164,14 +176,16 @@ def _run_gdp(
     if va_frames:
         # Use the most recent workbook's data where periods overlap.
         va_all = pl.concat(va_frames).unique(
-            subset=["industry", "period", "is_quarter"], keep="last"
+            subset=["industry", "period", "is_quarter"],
+            keep="last",
+            maintain_order=True,
         )
         n = _write_parquet(va_all, task.output, "gdp_value_added")
         results.append((task.output.name, n, "ok"))
 
     if dec_frames:
         dec_all = pl.concat(dec_frames).unique(
-            subset=["quarter", "component"], keep="last"
+            subset=["quarter", "component"], keep="last", maintain_order=True
         )
         n = _write_parquet(dec_all, task.extra_output, "gdp_decomposition")
         results.append((task.extra_output.name, n, "ok"))

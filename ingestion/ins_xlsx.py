@@ -56,6 +56,32 @@ def _parse_period(label) -> str | None:
     return None
 
 
+def _next_quarter(period: str) -> str:
+    year, quarter = int(period[:4]), int(period[-1])
+    return f"{year + 1}-Q1" if quarter == 4 else f"{year}-Q{quarter + 1}"
+
+
+def _repair_periods(periods: list[str | None]) -> list[str | None]:
+    """Correct a repeated quarter label from its position in the header.
+
+    INS publishes the 2023-Q3 column as 'T3-2022'. A repeated label is
+    replaced by the quarter following the previous quarterly column, but only
+    if that quarter is otherwise absent; any other repeat raises.
+    """
+    repaired: list[str | None] = []
+    previous_quarter = None
+    for period in periods:
+        if period is not None and period in repaired:
+            expected = _next_quarter(previous_quarter) if "-Q" in period else None
+            if expected is None or expected in periods or expected in repaired:
+                raise ValueError(f"Ambiguous repeated period label {period!r}")
+            period = expected
+        if period is not None and "-Q" in period:
+            previous_quarter = period
+        repaired.append(period)
+    return repaired
+
+
 def read_gdp_value_added(file_path: str | Path) -> pl.DataFrame:
     """Read the value-added-by-industry sheet.
 
@@ -65,22 +91,11 @@ def read_gdp_value_added(file_path: str | Path) -> pl.DataFrame:
     raw = pl.read_excel(file_path, sheet_name=_GDP_SHEET, has_header=False)
 
     # Row 3 (index 2) holds the period labels; column 0 is the industry.
-    periods = [_parse_period(v) for v in raw.row(2)]
-    raw_headers = ["industry"] + [
+    periods = _repair_periods([_parse_period(v) for v in raw.row(2)])
+    headers = ["industry"] + [
         p if p is not None else f"column_{i}"
         for i, p in enumerate(periods[1:], start=1)
     ]
-
-    # Deduplicate headers by appending positional suffix where needed.
-    seen: dict[str, int] = {}
-    headers: list[str] = []
-    for name in raw_headers:
-        if name in seen:
-            seen[name] += 1
-            headers.append(f"{name}_dup{seen[name]}")
-        else:
-            seen[name] = 0
-            headers.append(name)
 
     data = raw.slice(3)
 
@@ -107,13 +122,8 @@ def read_gdp_value_added(file_path: str | Path) -> pl.DataFrame:
         value_name="value_mdt",
     )
 
-    # Keep only real period labels (YYYY or YYYY-Qn), dropping the
-    # '_dupN' suffix used to disambiguate repeated source labels.
-    long = long.filter(
-        pl.col("period").str.contains(r"^\d{4}(-Q\d)?(_dup\d+)?$")
-    ).with_columns(
-        pl.col("period").str.replace(r"_dup\d+$", "").alias("period")
-    )
+    # Keep only real period labels (YYYY or YYYY-Qn).
+    long = long.filter(pl.col("period").str.contains(r"^\d{4}(-Q\d)?$"))
 
     return long.with_columns(
         pl.col("value_mdt").cast(pl.Float64, strict=False),
