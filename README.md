@@ -165,6 +165,7 @@ with a frequency-aware threshold (1 month daily, 6 monthly, 12 quarterly, 24 ann
 | Model | Description |
 | --- | --- |
 | `mart_macro_overview` | Annual GDP, unemployment, employment, exports/imports, trade balance |
+| `mart_headline_indicators` | One row per headline indicator: latest value, previous value and value a year earlier |
 | `mart_sector_indicators` | Tidy long series for all sectors, with `year`/`quarter`/`month` and typed `value` |
 | `mart_imf_series` | Tidy IMF series (BOP6, CGD, EXD, IIP6, MET) with dates and `period_type` |
 | `mart_imf_monetary` | Tidy IMF monetary series (broad money, money market rate, central bank survey) |
@@ -201,7 +202,9 @@ with a frequency-aware threshold (1 month daily, 6 monthly, 12 quarterly, 24 ann
 - Monetary coverage comes from IMF MFS (`mfs_ma`, `mfs_ir`, `mfs_cbs`), BCT
   and the IMF Fiscal Monitor (`fm`). The IMF money-market rate ends in
   2018-04, but the BCT TMM series now covers the current month; the Fiscal
-  Monitor includes projections through 2031.
+  Monitor includes projections through 2031. They are not flagged in the file,
+  so `fiscal_last_actual_year` in `dbt/dbt_project.yml` marks where actuals end;
+  update it after refreshing the Fiscal Monitor.
 - MFS levels arrive in base TND/USD units while `SCALE` states the
   presentation multiplier; `mart_imf_monetary` divides levels by `10^SCALE`
   and leaves percentage series unchanged.

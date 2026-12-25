@@ -74,6 +74,29 @@ models:
           - not_null
           - unique
 
+  - name: mart_headline_indicators
+    description: >
+      One row per headline indicator with its latest value, the previous
+      observation and the value a year earlier. Changes are in the
+      indicator's own unit (percentage points for rates).
+    columns:
+      - name: indicator
+        data_tests:
+          - not_null
+          - unique
+      - name: value
+        data_tests:
+          - not_null
+      - name: unit
+        data_tests:
+          - not_null
+      - name: period_date
+        data_tests:
+          - not_null
+      - name: previous_value
+        data_tests:
+          - not_null
+
   - name: mart_imf_series
     description: Tidy IMF SDMX series (BOP6, CGD, EXD, IIP6, MET) with dates.
     columns:
