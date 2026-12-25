@@ -179,6 +179,9 @@ with_freshness as (
 )
 
 select
-    *,
-    months_since_last > stale_after_months as is_stale
-from with_freshness
+    f.*,
+    f.months_since_last > f.stale_after_months as is_stale,
+    l.label as dataset_label
+from with_freshness f
+left join {{ ref('dataset_labels') }} l
+    on l.dataset = f.dataset

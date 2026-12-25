@@ -12,6 +12,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import io
 import os
 import sys
 from pathlib import Path
@@ -94,7 +95,7 @@ def _ensure_schema(conn, drop: bool) -> None:
     conn.commit()
 
 
-def _create_table(conn, name: str, df: pl.DataFrame) -> list[str]:
+def _create_table(conn, name: str, df: pl.DataFrame) -> None:
     cols_sql = sql.SQL(", ").join(
         sql.SQL("{} {}").format(
             sql.Identifier(col), sql.SQL(_pg_type(dtype))
@@ -110,24 +111,15 @@ def _create_table(conn, name: str, df: pl.DataFrame) -> list[str]:
                 sql.Identifier(name), cols_sql
             )
         )
-    cols = [f'"{c}"' for c in df.columns]
-    placeholders = ", ".join(["%s"] * len(cols))
-    rows = [
-        tuple(
-            None if v is None else
-            (v.isoformat() if hasattr(v, "isoformat") else v)
-            for v in row
-        )
-        for row in df.iter_rows()
-    ]
-    with conn.cursor() as cur:
-        cur.executemany(
-            f'INSERT INTO raw."{name}" ({", ".join(cols)}) '
-            f"VALUES ({placeholders})",
-            rows,
+        # Nulls are written unquoted and empty strings quoted, so COPY's CSV
+        # format keeps them apart.
+        cur.copy_expert(
+            sql.SQL("COPY raw.{} FROM STDIN WITH (FORMAT csv)").format(
+                sql.Identifier(name)
+            ),
+            io.StringIO(df.write_csv(include_header=False)),
         )
     conn.commit()
-    return cols
 
 
 def load(sectors: list[str] | None = None, drop: bool = False) -> bool:

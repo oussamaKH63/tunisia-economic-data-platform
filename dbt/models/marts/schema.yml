@@ -309,6 +309,9 @@ models:
       - name: dataset
         data_tests:
           - not_null
+      - name: dataset_label
+        data_tests:
+          - not_null
       - name: rows
         data_tests:
           - not_null

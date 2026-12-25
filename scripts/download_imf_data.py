@@ -2,10 +2,16 @@
 
 from __future__ import annotations
 
+import sys
 import urllib.request
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from ingestion.download import save_if_valid
+from ingestion.imf_sdmx import read_imf_sdmx
+
 BASE = "https://api.imf.org/external/sdmx/2.1/data"
 
 SOURCES = [
@@ -30,9 +36,9 @@ SOURCES = [
 
 def main() -> None:
     for url, dest in SOURCES:
-        dest.parent.mkdir(parents=True, exist_ok=True)
         print(f"Downloading {dest.name}...")
-        urllib.request.urlretrieve(url, dest)
+        with urllib.request.urlopen(url, timeout=90) as response:
+            save_if_valid(response.read(), dest, read_imf_sdmx)
     print(f"Wrote {len(SOURCES)} files.")
 
 

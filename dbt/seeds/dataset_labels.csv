@@ -1,0 +1,64 @@
+dataset,label
+agricultural_product_harvested,Crop production
+aquaculture,Aquaculture production
+distribution_of_agricultural_land_by_type_of_use,Agricultural land by use
+distribution_of_livestock_by_region,Livestock by region
+evolution_of_the_area_sown_to_cereals,Area sown to cereals
+harvested_area,Harvested area
+livestock_number,Livestock numbers
+marine_fisheries_live_weight_in_tons,Marine fisheries catch
+poultry_farming,Poultry farming
+production_and_utilization_of_milk_on_the_farm,Farm milk production
+structural_data_for_agriculture,Agricultural land and farms
+total_production_of_meat_by_type,Meat production by type
+graduate_students,University graduates
+regular_registered_students,Registered students
+teaching_staff,Teaching staff
+pharmacies,Pharmacies
+private_health_infrastructure,Private health facilities
+public_health_infrastructure,Public health facilities
+general_indicators_of_infrastructure,"Water, power and sewage connection rates"
+annual_evolution_of_the_minimum_wage_48_hours_plan,Minimum wage (annual)
+employed_by_industry,Employment by industry
+evolution_of_active_population_by_sex,Labour force by sex
+evolution_of_job_placements_completed,Job placements
+job_creation_evolution_by_sex,Net job creation by sex
+monthly_evolution_of_the_minimum_wage_48_hours_plan,Minimum wage (monthly)
+received_job_requests,Job applications received
+evolution_de_l_indice_des_prix_a_la_consommation_familiale_selo,Consumer price index by base year
+indice_annuel_des_prix_a_la_consommation_familiale_ipc_2015_100,Consumer price index (annual)
+indice_mensuel_des_prix_a_la_consommation_familiale_ipc_2015_10,Consumer price index (monthly)
+inflation_glissement_annuel,Inflation (year on year)
+variations_des_indices_des_prix_a_la_consommation_ipc_2015_100,Consumer price changes
+extreme_poverty_rate_by_place_of_residence,Extreme poverty rate
+general_data,Housing stock and occupancy
+general_data_1,Households and equipment
+housing_structures_by_type,Housing by type
+poverty_rate_by_place_of_residence,Poverty rate
+average_length_of_stay_days,Average tourist stay
+bed_capacity,Hotel bed capacity
+direct_tourism_jobs,Direct tourism jobs
+number_of_touristic_establishments,Tourist establishments
+touristic_foreign_exchange_earnings,Tourism foreign exchange earnings
+balance_commerciale_annuelle_millions_de_dinars,Trade balance (annual)
+balance_commerciale_mensuelle_millions_de_dinars,Trade balance (monthly)
+balance_commerciale_par_type_d_utilisation_a_l_export,Exports by type of use
+balance_commerciale_par_type_d_utilisation_a_l_import,Imports by type of use
+export_selon_groupement_sectoriel_d_activite,Exports by sector
+export_selon_groupement_sectoriel_d_activite_cvs_cec,Exports by sector (seasonally adjusted)
+import_selon_groupement_sectoriel_d_activite,Imports by sector
+import_selon_groupement_sectoriel_d_activite_cvs_cec,Imports by sector (seasonally adjusted)
+bop6,Balance of payments
+cgd,Central government debt
+exd,External debt
+iip6,International investment position
+met,Merchandise trade (monthly)
+mfs_cbs,Central bank survey
+mfs_ir,Interest rates (IMF)
+mfs_ma,Monetary aggregates (IMF)
+fm,Public finances (Fiscal Monitor)
+bct_policy_rate,Policy rate
+bct_money_market_rate,Money market rate (TMM)
+bct_exchange_rates,Exchange rates
+bct_monetary_aggregates,Monetary aggregates (BCT)
+gdp_decomposition,GDP by expenditure

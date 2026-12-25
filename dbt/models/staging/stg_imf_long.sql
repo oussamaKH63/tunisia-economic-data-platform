@@ -10,7 +10,7 @@
 select
     '{{ dataset }}' as dataset,
     data_domain,
-    "REF_AREA" as ref_area,
+    ref_area,
     coalesce(nullif(trim(indicator), ''), 'TOTAL') as indicator,
     counterpart_area,
     freq,

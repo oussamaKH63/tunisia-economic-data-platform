@@ -88,7 +88,18 @@ POSTGRES_PASSWORD=tunisia_dev
 
 ## Running the pipeline
 
-Run in this order:
+One command downloads the BCT and IMF data, ingests, loads Postgres and runs
+`dbt build`. INS files are still downloaded by hand into `data/raw/ins/`.
+
+```powershell
+python scripts/refresh.py
+python scripts/refresh.py --skip-download    # rebuild from the files on disk
+```
+
+A download that does not parse, or that shrinks by more than 10%, is rejected
+and the current file is kept.
+
+To run the steps one by one:
 
 ```powershell
 # 1. Raw files → curated parquet
@@ -100,9 +111,8 @@ python -m ingestion.pipeline --dry-run       # preview
 python -m ingestion.db
 python -m ingestion.db --sector gdp --drop   # drop & recreate `raw`
 
-# 3. Transform with dbt
-dbt run   --project-dir dbt --profiles-dir dbt
-dbt test  --project-dir dbt --profiles-dir dbt
+# 3. Load seeds, build models and run tests
+dbt build --project-dir dbt --profiles-dir dbt
 ```
 
 ### Viewing the data

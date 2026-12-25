@@ -12,11 +12,17 @@ Usage:
 from __future__ import annotations
 
 import re
+import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from ingestion.bct import read_bct_export
+from ingestion.download import save_if_valid
+
 RAW_DIR = PROJECT_ROOT / "data" / "raw" / "ins" / "bct"
 PAGE = "https://www.bct.gov.tn/bct/siteprod/tableau_statistique_a.jsp?params="
 EXPORT = "https://www.bct.gov.tn/bct/siteprod/stat_mens_csv.jsp"
@@ -77,8 +83,6 @@ def _export_url(pilote: str, variables: list[str], start: str, end: str) -> str:
 
 
 def main() -> None:
-    RAW_DIR.mkdir(parents=True, exist_ok=True)
-
     for series in SERIES:
         end = _latest_date(series["pilote"], series["fallback_end"])
         url = _export_url(
@@ -86,10 +90,10 @@ def main() -> None:
         )
         data = _get(url)
         destination = RAW_DIR / f"{series['name']}.html"
-        destination.write_bytes(data)
+        rows = save_if_valid(data, destination, read_bct_export)
         print(
             f"Wrote {destination.name} "
-            f"({len(data):,} bytes, {series['start']}..{end})"
+            f"({rows:,} rows, {series['start']}..{end})"
         )
 
 

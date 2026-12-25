@@ -20,6 +20,17 @@ seeds:
         data_tests:
           - not_null
 
+  - name: dataset_labels
+    description: Readable English name for every dataset, maintained by hand.
+    columns:
+      - name: dataset
+        data_tests:
+          - not_null
+          - unique
+      - name: label
+        data_tests:
+          - not_null
+
   - name: category_unit_overrides
     description: Categories whose unit differs from their dataset default.
     columns:
